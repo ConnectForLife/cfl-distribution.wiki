@@ -193,6 +193,8 @@ The example below shows the script with static response to any message from any 
 
     { "message": "Thank you for your message. If you have questions please contact your caregiver." }
 
+[[/Images/sms3.4.png]]
+
 To any message received by the system, a following message will be sent:
 
     Thank you for your message. If you have questions please contact your caregiver.
