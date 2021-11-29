@@ -166,7 +166,7 @@ The Automatic Response Script is written in the [Velocity template language](htt
 The template execution must result in a valid JSON String representing an object with two properties. An mandatory `message` 
  String with the test to sent and optional `customParameters` with an object which represents key-value pairs of custom
  parameters. The custom parameters are present during creation of outgoing request, see: 
- (How to build JSON configuration template)[#how-to-build-json-configuration-template]
+ [How to build JSON configuration template](#how-to-build-json-configuration-template)
 
     {
         "message": String,
