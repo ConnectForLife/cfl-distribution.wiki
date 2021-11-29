@@ -219,3 +219,5 @@ The Automatic Response Script will render different JSON based on whether the ph
     #else
     { "message": "I'm sorry, we don't recognize your phone number." }
     #end
+
+[[/Images/sms3.5.png]]
