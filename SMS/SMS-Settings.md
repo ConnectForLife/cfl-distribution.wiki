@@ -8,9 +8,15 @@ To access this page, you need to click the “Settings” button on the "SMS" pa
 
 [[/Images/sms3.1.png]]
 
-An SMS service provider isa business entity that provides SMS messaging services but is not a mobile network operator. It acts as a middleman between mobile network operators and SMS service users. SMS service providers are also known as SMS gateway providers, SMS resellers or SMS brokers. This module was tested withNexmo and Voxeo, however any SMS provider that exposes a REST API should be possible to integrate with this module.
+An SMS service provider is a business entity that provides SMS messaging services but is not a mobile network operator. It
+ acts as a middleman between mobile network operators and SMS service users. SMS service providers are also known as SMS
+ gateway providers, SMS resellers or SMS brokers. This module was tested with Nexmo and Voxeo, however any SMS provider
+ that exposes a REST API should be possible to integrate with this module.
 
 While the module can be used with most SMS providers that support HTTP, a configuration template needs to be defined for a given provider. These templates define multiple technical aspects of configuration, such as interpreting response codes or mapping values to payload fields. 
+
+Regardless of the selected provider, you can define a script to create an automatic response to messages sent to the
+ Connect for Life instance. For more information see [Automatic Response Script](#automatic-response-script) section.
 
 In order to use a particular provider, you need to define a configuration template for it.
 
@@ -41,57 +47,57 @@ You can also use this screen to import JSON files of configuration templates for
 
 Templates are defined via json files including fields needed for desired provider settings. Example for Nexmo provider: 
 
-	[
-  		{
-    			"name": "nexmo",
-    			"configurables": [
-      				"from",
-      				"api_key",
-      				"api_secret"
-    			],
-    			"outgoing": {
-      				"maxSmsSize": "160",
-      				"maxRecipient": "1",
-      				"millisecondsBetweenMessages": "1",
-      				"exponentialBackOffRetries": "true",
-      				"hasAuthentication": "false",
-      				"request": {
-        				"type": "POST",
-        				"urlPath": "https://rest.nexmo.com/sms/json",
-        				"recipientsSeparator": ",",
-        				"bodyParameters": {
-          					"api_key": "[api_key]",
-	  					"api_secret": "[api_secret]",
-          					"from": "[from]",
-          					"to": "[recipients]",
-          					"text": "[message]"
-        				}
-      				},
-      				"response": {
-        				"multiLineRecipientResponse": "true",
-        				"singleRecipientResponse": "true",
-        				"extractSingleSuccessMessageId": "^ID: ([0-9a-zA-Z]+)$",
-        				"extractSingleFailureMessage": "^ERR: (.*)$",
-        				"extractSuccessMessageIdAndRecipient": "^ID: ([0-9a-zA-Z]+) To: ([0-9]+)$",
-        				"extractFailureMessageAndRecipient": "^ERR: (.*) To: ([0-9]+)$"
-      				}
-    			},
-    			"status": {
-     				"messageIdKey": "apiMsgId",
-      				"statusKey": "status",
-      				"statusSuccess": "003|004|008",
-      				"statusFailure": "005|006|007|009|010|012|014"
-    			},
-    			"incoming": {
-      				"messageKey": "text",
-      				"senderKey": "from",
-      				"recipientKey": "to",
-      				"msgIdKey": "moMsgId",
-      				"timestampKey": "timestamp"
-    			}
-  		}
-	]
-	
+    [
+        {
+            "name": "nexmo",
+            "configurables": [
+                "from",
+                "api_key",
+                "api_secret"
+            ],
+            "outgoing": {
+                "maxSmsSize": "160",
+                "maxRecipient": "1",
+                "millisecondsBetweenMessages": "1",
+                "exponentialBackOffRetries": "true",
+                "hasAuthentication": "false",
+                "request": {
+                    "type": "POST",
+                    "urlPath": "https://rest.nexmo.com/sms/json",
+                    "recipientsSeparator": ",",
+                    "bodyParameters": {
+                          "api_key": "[api_key]",
+                          "api_secret": "[api_secret]",
+                          "from": "[from]",
+                          "to": "[recipients]",
+                          "text": "[message]"
+                    }
+                },
+                "response": {
+                    "multiLineRecipientResponse": "true",
+                    "singleRecipientResponse": "true",
+                    "extractSingleSuccessMessageId": "^ID: ([0-9a-zA-Z]+)$",
+                    "extractSingleFailureMessage": "^ERR: (.*)$",
+                    "extractSuccessMessageIdAndRecipient": "^ID: ([0-9a-zA-Z]+) To: ([0-9]+)$",
+                    "extractFailureMessageAndRecipient": "^ERR: (.*) To: ([0-9]+)$"
+                }
+            },
+            "status": {
+                "messageIdKey": "apiMsgId",
+                "statusKey": "status",
+                "statusSuccess": "003|004|008",
+                "statusFailure": "005|006|007|009|010|012|014"
+            },
+            "incoming": {
+                "messageKey": "text",
+                "senderKey": "from",
+                "recipientKey": "to",
+                "msgIdKey": "moMsgId",
+                "timestampKey": "timestamp"
+            }
+        }
+    ]
+    
 **name** – name of provider
 
 **configurables** – section containing configurable fields (visible on UI):
@@ -149,3 +155,65 @@ Templates are defined via json files including fields needed for desired provide
 * recipientKey – the key used by the provider to indicate the recipient
 * msgIdKey – the key used by the provider to indicate the message ID 
 * timestampKey – the key used by the provider to indicate the timestamp
+
+### Automatic Response Script
+
+The Automatic Response Script is an optional function which allows advanced administrators or system integrators to define
+ what response should be sent automatically to messages received by the system from the particular provider.
+ 
+The Automatic Response Script is written in the [Velocity template language](https://velocity.apache.org/engine/2.3/user-guide.html#velocity-template-language-vtl-an-introduction).
+
+The template execution must result in a valid JSON String representing an object with two properties. An mandatory `message` 
+ String with the test to sent and optional `customParameters` with an object which represents key-value pairs of custom
+ parameters. The custom parameters are present during creation of outgoing request, see: 
+ (How to build JSON configuration template)[#how-to-build-json-configuration-template]
+
+    {
+        "message": String,
+        "customParameters": {}
+    }
+
+The Velocity context contains a reference with a information about message which caused the script to execute and
+ references to configured Java services.
+
+The `messageContext` reference is an object with following properties:
+* config - the SMS Configuration which has received the message, for details see: `org.openmrs.module.sms.api.configs.Config`
+* senderPhoneNumber - a String with phone number of the message sender, as provided by the SMS provider (e.g.: it may not
+ contain a plus prefix for a country code)
+* message - a String with the message text
+* receivedAt - a Java Date object of a date when the message was received
+* providerMessageId - am ID of the message as provided by the SMS provider
+
+Additionally, any service configured by Global Parameter: `sms.velocity-template.context.beans.map`. The Global Parameter
+ description has more details.
+
+#### Simple Example
+
+The example below shows the script with static response to any message from any sender.
+
+    { "message": "Thank you for your message. If you have questions please contact your caregiver." }
+
+To any message received by the system, a following message will be sent:
+
+    Thank you for your message. If you have questions please contact your caregiver.
+
+#### Advanced example
+
+The example below shows the script with different response text depending on whether the sender's phone number is
+ registered in the system or not.
+ 
+The GP `sms.velocity-template.context.beans.map` must be used to configure `cflPersonService` to be added to Velocity
+ context:
+
+    cflPersonService:cflPersonService
+
+The Automatic Response Script will render different JSON based on whether the phone number has been found or not:
+
+    #set($normalizedSenderNumber = $messageContext.senderPhoneNumber)
+    #set($persons = $cflPersonService.findByPhone($normalizedSenderNumber, false))
+     
+    #if($persons.size() > 0)
+    { "message": "Thank you for your message. If you have questions please contact your caregiver." }
+    #else
+    { "message": "I'm sorry, we don't recognize your phone number." }
+    #end
