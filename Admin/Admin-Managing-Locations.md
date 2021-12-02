@@ -1,81 +1,103 @@
 # Manage Locations
 
-Locations settings are available from the "Advanced Administration" page.
+Locations settings are available from the "Configure Metadata" page. Once in the "Configure Metadata" page, go to "Manage Locations" link
 
-[[/Images/admin7.1.png]]
+[[/Images/adminlocation1_1.png]]
 
 ## Add location
 
 To add a new location, you need to click the "Add Location” link on the "Managing Locations" page
 
-[[/Images/admin7.2.png]]
+[[/Images/adminlocation1_2.png]]
 
 After that, you are being redirected to the page where you can provide all of the needed data. After filling in the fields, click "Save Location” to add the location to the OpenMRS.
 
-[[/Images/admin7.3.png]]
+[[/Images/adminlocation1_3.png]]
 
 After logging out and logging in again, added location should be available on the location dropdown list on the top right bar. It should also be available from other features using locations like e.g: manage visits or visits overview if a suitable location tag is added.
 
-[[/Images/admin7.4.png]]
+[[/Images/adminlocation1_4.png]]
 
 ## Edit location
 
-To edit a location, you need to click on one of the existing location links. 
+To edit a location, you need to click on one of the pencil icons of existing location which you can find to the right. 
 
-[[/Images/admin7.5.png]]
+[[/Images/adminlocation2_1.png]]
 
-The "Location details" page is displayed with additional "Retire this Location” and "Permanently Delete this Location” sections. After filling in the fields, click the "Save Location” button to confirm your changes.
-
-[[/Images/admin7.6.png]]
+ After filling in the fields, click the "Save Location” button to confirm your changes.
 
 ## Delete location
 
-Location can be deleted in 3 ways: 
+Location can be deleted in 2 ways: 
 
-* from the "Location details" page
+* from the "Location management" page
 	* retire a location
 	* delete a location permanently
-* from the "Location management" page
-	* delete a location.
 
-To Retire a location, you need to click the "Retire this Location” button in the "Retire this Location” section and filling in the reason text field, which is mandatory. As a result of this action, the location is still visible on the "Location management" page, but it’s not available from the location dropdown list on the homepage. To delete a location permanently, you need to click the "Permanently Delete location” button in „Permanently Delete location” section. After that, a location is deleted permanently and can’t be brought back.
+To Retire a location, you need to click the cross icon "Delete". As a result of this action, the location is still visible on the "Location management" page, but it’s not available from the location dropdown list on the homepage. You can also add the reason in the textbox. You can restore the location later by click the arrow icon "Restore". To delete a location permanently, you need to click the trashcan icon "Delete Forever” . After that, a location is deleted permanently and can’t be brought back.
 
-[[/Images/admin7.7.png]]
-
-To delete a location from the "Location Management" page, you need to check a checkbox on the left of the location you wish to delete and click „Delete Locations” button at the bottom. You can delete more than one location this way. 
-
-[[/Images/admin7.8.png]]
+[[/Images/adminlocation3_1.png]]
 
 ## Location tags
 
 ### Add location tag
 
-To add a location tag, you need to click "Manage Location Tags" in the location section on "Advanced Administration" page. 
+To add a location tag, you need to click "Manage Location Tags" in the location section on "Configure Metadata" page. 
 
-[[/Images/admin7.9.png]]
+[[/Images/adminlocation1_1.png]]
 
-Click the "Add Location Tag” link, fill in Name and Description and click "Save". Added Location Tag should be visible on the "Edit Location" page of each Location. Marking a checkbox near the location tag adds it to the location.
+Click the "Add New Location Tag” link, fill in Name and Description and click "Save".
 
-[[/Images/admin7.10.png]]
+ Added Location Tag should be visible on the "Edit Location" page of each Location. Marking a checkbox near the location tag adds it to the location. This is currently only available in the legacy admin UI.
 
-[[/Images/admin7.11.png]]
+Location Tags added to a particular location should be visible also on the "Location Management" page in the legacy admin UI.
 
-Location Tags added to a particular location should be visible also on the "Location Management" page.
+[[/Images/admin7.1.png]]
 
 [[/Images/admin7.12.png]]
 
 ### Retire location tag
 
-To Retire a location Tag, you need to click location tag link to move to its Editing Location Tag Page. Then, In the "Delete Forever/Retire" section, you can fill in the reason and click the "Retire” button.
+To Retire a location Tag, you need to click the cross icon "Retire" of the location tag. Then, In the "Retire Location" section, you can fill in the reason and click the "Confirm” button.
 
-[[/Images/admin7.13.png]]
+[[/Images/adminlocation4_1.png]]
 
 ### Delete location tag
 
-To Delete a location Tag forever, you need to click location tag link to move to its Editing Location Tag Page. Then, In "Delete Forever/Retire" section, you can click the "Delete Forever” button.
-
-[[/Images/admin7.14.png]]
+To Delete a location Tag forever, you need to click the trashcan icon "Delete Forever" of the location tag. Then, In "Delete Forever" section, you can click the "Confirm” button.
 
 **Note:** Location tags in use cannot be deleted!
 
-[[/Images/admin7.15.png]]
+## Configure Location Attributes
+
+Locations settings are available from the "Configure Metadata" page. Once in the "Configure Metadata" page, go to "Manage Location Attribute Types" link
+
+[[/Images/adminlocation1_1.png]]
+
+The Location Attributes are the fields that are available when you create a new location or edit a location. You can configure new attributes or edit attributes of locations to your specific need.
+
+[[/Images/adminlocation5_1.png]]
+
+### Create / Edit new Location Attribute
+
+Here you can define the new attributes or edit the attributes. You have to give the attribute a name and define its data type. You can also change the "handler" which means how the end user can enter the data (e.g. free text, buttons, dropdown)
+
+[[/Images/adminlocation5_2.png]]
+
+In the example below we will create a new attribute of the boolean data type together with the boolean field dataType handler. 
+
+[[/Images/adminlocation5_3.png]]
+
+If you then go "Manage Location" and create or edit a location, you will see the new attribute available in the list to be filled in;
+
+[[/Images/adminlocation5_4.png]]
+
+### Location Attributes can be deleted in 2 ways: 
+
+* from the "Manage Location Attribute Types" page
+	* retire a location attributes
+	* delete a location attributes permanently
+
+To Retire a location attribute, you need to click the cross icon "Retire". As a result of this action, the location attribute is still visible on the "Manage Location Attribute Type" page, but it’s not available anymore in new/edit location page. You can also add the reason in the textbox. You can restore the location attribute later by click the arrow icon "Restore". To delete a location attribute permanently, you need to click the trashcan icon "Delete Forever” . After that, a location attribute is deleted permanently and can’t be brought back.
+
+[[/Images/adminlocation5_1.png]]
