@@ -12,25 +12,17 @@ To add a new user account, you need to click the "Add New Account" button.
 
 [[/Images/admin2.2.png]]
 
-On this page, applicable person details need to be filled in.
+On this page, in the "Person Details" section, applicable person details need to be filled in.
 
-[[/Images/admin2.3.png]]
-
-Checkboxes in user account details and provider details expand options to create a desirable account.
+[[/Images/adminaccount1_1.png]]
 
 #### User Account
 
-To add this account, "username", "privilege level" and "password" fields are mandatory. Password needs to be at least 8 characters long, and it should have at least one uppercase, one lowercase, one digit and, optionally, special char. Password should be retyped in the “Confirm Password” field. The user account location also should be chosen.
+To add the account, "username", "Locations", "User Role" and "password" fields are mandatory. Password needs to be at least 8 characters long, and it should have at least one uppercase, one lowercase, one digit and, optionally, special char. Password should be retyped in the “Confirm Password” field. The user account location also should be chosen.
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login. Below is a list of checkboxes to mark representing capabilities that the user will have.
 
-[[/Images/admin2.4.png]]
-
-#### Provider Account
-
-To add a provider, the "Identifier" field needs to be filled in and the "Provider Role" should be chosen.
-
-[[/Images/admin2.5.png]]
+[[/Images/adminaccount1_2.png]]
 
 #### Specific accounts
 
@@ -46,13 +38,23 @@ To add specific accounts, certain details need to be specified during creating a
 
 **Note:** if applicable, while creating an admin user, the “Has Super User Privileges” checkbox in the capabilities section can be checked. The user with these privileges can, for example, see the details from the other locations (patients, their profiles, visits, etc.).
 
+[[/Images/adminaccount1_5.png]]
+
+#### Provider Account
+
+To add a provider, you need to create the account first and then go to edit the account. Below you find the "Add Provider Account" button. After clicking this, the "Identifier" field needs to be filled in and the "Provider Role" should be chosen.
+
+[[/Images/adminaccount1_3.png]]
+
+[[/Images/adminaccount1_4.png]]
+
 ### Editing user account
 
 Clicking the "pen" icon near an account opens it’s "Edit account" page. On the edit page, provided person details are displayed, with user accounts. To edit user account, you need to click the "pen" icon in the top right corner of the section.
 
 #### Adding new User Account
 
-By clicking the “+” icon, another user account can be created. It is performed like described in adding new account section. Added user account can be retired by clicking the “Retire” button.
+By clicking the “+” icon, another user account can be created. Added user account can be retired by clicking the “Retire” button.
 
 [[/Images/admin2.6.png]]
 
