@@ -9,6 +9,7 @@
 * [[Managing Persons|Admin-Managing-Persons]]
 * [[Managing Apps|Admin-Managing-Apps]]
 * [[Managing Locations|Admin-Managing-Locations]]
+* [[Managing Countries|Admin-Managing-Countries]]
 * [[Metadata Sharing|Admin-Metadata-Sharing]]
 </details>
 
