@@ -51,6 +51,7 @@
 <summary>Messages</summary>
 
 * [[Messages Module|Messages]]
+* [[Messages Two-Way Communication|Messages-Responsive-Messaging]]
 * [[Messages Administration|Messages-Administration]]
 </details>
 
