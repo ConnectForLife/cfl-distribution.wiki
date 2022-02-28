@@ -67,6 +67,7 @@
   
 <details>
 <summary>Registration</summary>
+
 * [[Registration Guide|Registration]]
 * [[Registration Administration|Registration-Administration]]
 
@@ -74,6 +75,7 @@
 
 <details>
 <summary>Reports</summary>
+
 * [[Configure reports|Reporting-ExcelTemplates]]
 * [[Configure report UI|Reporting-ReportInUI]]
 </details>
