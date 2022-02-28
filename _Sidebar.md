@@ -67,16 +67,15 @@
   
 <details>
 <summary>Registration</summary>
+* [[Registration Guide|Registration]]
+* [[Registration Administration|Registration-Administration]]
 
-* [[Configure reports |Reporting-ExcelTemplates]]
-* [[Configure report UI|Reporting-ReportInUI]]
 </details>
 
 <details>
 <summary>Reports</summary>
-
-* [[Registration Guide|Registration]]
-* [[Registration Administration|Registration-Administration]]
+* [[Configure reports |Reporting-ExcelTemplates]]
+* [[Configure report UI|Reporting-ReportInUI]]
 </details>
 
 <details>
