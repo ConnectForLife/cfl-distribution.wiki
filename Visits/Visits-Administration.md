@@ -2,7 +2,7 @@
 
 ## Managing visit types
 
-### Adding visit type
+### Adding visit types
 
 The "Visit Types" can be added per implementation by the admin user. To achieve this, the user needs to access System Administration -> Advanced Administration –> Visits -> Manage Visit Types page.
 
