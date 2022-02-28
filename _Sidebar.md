@@ -74,7 +74,7 @@
 
 <details>
 <summary>Reports</summary>
-* [[Configure reports |Reporting-ExcelTemplates]]
+* [[Configure reports|Reporting-ExcelTemplates]]
 * [[Configure report UI|Reporting-ReportInUI]]
 </details>
 
