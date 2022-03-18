@@ -109,5 +109,6 @@
 * [[Creating new charts on the patient dashboard|Technical-Manuals-Creating-new-charts-on-the-patient-dashboard]]
 * [[Metadata Export in CFL|Technical-Manuals-Metadata-Export-in-CfL]]
 * [[Concepts for actor questions and responses|Technical-Manuals-Concepts-for-actor-questions-and-responses]]
+* [[How add and configure programs widget|How-add-and-configure-programs-widget]]
 </details>
   
