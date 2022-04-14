@@ -1,4 +1,4 @@
-[Home]([Home])
+[Home](./Home)
 <details>
 <summary>Administration</summary>
 
