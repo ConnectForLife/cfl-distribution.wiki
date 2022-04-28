@@ -6,15 +6,15 @@
 
 The "Visit Types" can be added per implementation by the admin user. To achieve this, the user needs to access System Administration -> Advanced Administration –> Visits -> Manage Visit Types page.
 
-[[/Images/vis5.1.png]]
+[[/uploads/vis5.1.png]]
 
 On this page a list active and retired visit types is available. The link allowing to create a new visit type is available as well.
 
-[[/Images/vis5.2.png]]
+[[/uploads/vis5.2.png]]
 
 To create a new visit type, name and optionally description need to be provided. Saved visit type will be displayed on current visit types list.
 
-[[/Images/vis5.3.png]]
+[[/uploads/vis5.3.png]]
 
 Created visit type will be accessible on the "Visit type" dropdowns on the scheduling and editing visit pages at the patient profile.Documentation regarding creating visit form is available [here](https://wiki.openmrs.org/display/docs/Html+Form+Entry+Module).
 
@@ -22,7 +22,7 @@ Created visit type will be accessible on the "Visit type" dropdowns on the sched
 
 To edit the visit type the user needs to click the "Name" of the visit type that needs changes. On this page, the user can edit the "Name" and the "Description" of the "Visit type".
 
-[[/Images/vis5.4.png]]
+[[/uploads/vis5.4.png]]
 
 Edited visit type will be accessible on the visit type dropdowns on the scheduling and editing visit pages in visits module available on general actions panel on patient’s dashboard.
 
@@ -30,15 +30,15 @@ Edited visit type will be accessible on the visit type dropdowns on the scheduli
 
 On editing visit type page, the user can retire desired visit type. This means that visit type won’t be available on schedule/edit visit pages for patients.
 
-[[/Images/vis5.5.png]]
+[[/uploads/vis5.5.png]]
 
 Retired visit type is displayed on managing visit types list, but the name of this type is crossed out.
 
-[[/Images/vis5.6.png]]
+[[/uploads/vis5.6.png]]
 
 Retired visit type can be unretired on editing visit type page.
 
-[[/Images/vis5.7.png]]
+[[/uploads/vis5.7.png]]
 
 ### Deleting visit type
 
@@ -62,21 +62,21 @@ Exemplary value:
 
 	Morning,Afternoon,Evening
 	
-[[/Images/vis5.8.png]]
+[[/uploads/vis5.8.png]]
 
 The effect:
 
-[[/Images/vis5.9.png]]
+[[/uploads/vis5.9.png]]
 
 ## Editing visit locations
 
 The "Visit locations" available on the dropdown on scheduling and editing visit pages for patients are configured by adding visit tag to desired location. To acquire this, the user needs to open “Manage locations” link on the advanced administration page.
 
-[[/Images/vis5.10.png]]
+[[/uploads/vis5.10.png]]
 
 On the displayed locations list, the user needs to click the name of the desired location and on the editing location page, check the “Visit location” checkbox.
 
-[[/Images/vis5.11.png]]
+[[/uploads/vis5.11.png]]
 
 All of the locations tagged this way will be available on the scheduling and editing visit pages for patient.
 
@@ -94,7 +94,7 @@ Exemplary value input:
 
 	SCHEDULED,OCCURRED,MISSED,newVisitStatus,testStatus
 	
-[[/Images/vis5.12.png]]
+[[/uploads/vis5.12.png]]
 
 Statuses provided for this global property are used on the "Managing visits" page, editing visit page and on visits widget on the patient dashboard.
 
@@ -118,7 +118,7 @@ To change amount of days to mark visit as missed, the value of “visits.minimum
 
 To enable visit notes availability (stethoscope icon on the manage visit page for patient), the right global properties should be set.
 
-[[/Images/vis5.13.png]]
+[[/uploads/vis5.13.png]]
 
 The first global property, “visits.visit-form-uri", should have value with the URI leading to current visit form, which consists of patient and visit uuid.
 

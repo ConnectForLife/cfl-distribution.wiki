@@ -2,7 +2,7 @@
 
 The "Call Flows" module’s architecture is depicted in the figure below. 
 
-[[/Images/cf3.1.png]]
+[[/uploads/cf3.1.png]]
 
 The caller’s call is connected with the call flows module by the IVR provider using HTTP requests. Once connected, the call flow module uses a specific call flow that was designed earlier to conduct the interaction. 
 

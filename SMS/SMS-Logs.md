@@ -4,15 +4,15 @@ SMS Logs module enables tracking all SMS messages sent through Connect For Life 
 
 To access, you need to click the “Logs” button on the "SMS" panel:
 
-[[/Images/sms4.1.png]]
+[[/uploads/sms4.1.png]]
 
 SMS Log can be searched by the recipient phone number or timestamp.
 
 The table can be ordered by every column by clicking on the column header.
 
-[[/Images/sms4.2.png]]
+[[/uploads/sms4.2.png]]
 
-[[/Images/sms4.3.png]]
+[[/uploads/sms4.3.png]]
 
 The SMS Logs table contains the following fields:
 

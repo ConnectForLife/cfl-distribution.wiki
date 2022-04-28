@@ -34,6 +34,6 @@ The SMS API module provides implementers with an event-driven SMS framework. Imp
 
 The SMS module protects access to its functionality using an SMS module Privilege Role In OpenMRS Connect For Life System only the user with Admin privileges has this Role and can access SMS functionalities by choosing SMS functionality from System Administration.
 
-[[/Images/sms1.1.png]]
+[[/uploads/sms1.1.png]]
 
-[[/Images/sms1.2.png]]
+[[/uploads/sms1.2.png]]

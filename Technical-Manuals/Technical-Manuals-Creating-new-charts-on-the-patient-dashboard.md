@@ -20,11 +20,11 @@ There are two types of charts.
 
 The first type is a bar chart without any grouping on the X-axis: 
 
-[[/Images/create-charts.1.png]]
+[[/uploads/create-charts.1.png]]
 
 The second type, is a bar chart that has data grouping on the X-axis:
 
-[[/Images/create-charts.2.png]]
+[[/uploads/create-charts.2.png]]
 
 ## Adding a chart without data grouping
 
@@ -32,23 +32,23 @@ First, we need to add a new data set definition with the SQL query that will be 
 
 1. Go to *System Administration*
 
-[[/Images/create-charts.3.png]]
+[[/uploads/create-charts.3.png]]
 
 1. Select *Advanced Administration*
 
-[[/Images/create-charts.4.png]]
+[[/uploads/create-charts.4.png]]
 
 1. Select *Data Set Definitions* under *Manager Report Definitions*
 
-[[/Images/create-charts.5.png]]
+[[/uploads/create-charts.5.png]]
 
 1. Click the ‘+’ icon next to **SQL Dataset** to add a new data set definition 
 
-[[/Images/create-charts.6.png]]
+[[/uploads/create-charts.6.png]]
 
 1. Give the data set a name and description and click Submit
 
-[[/Images/create-charts.7.png]]
+[[/uploads/create-charts.7.png]]
 
 1. Enter SQL query in the form. You need to follow a few pointers when creating the query:
    1. The query must return integer values (most often these are count(\*) functions)
@@ -69,18 +69,18 @@ As we can see query returns integer values (from count(\*) functions) and each �
 
 The query can return for example:
 
-[[/Images/create-charts.8.png]]
+[[/uploads/create-charts.8.png]]
 
 The next step is to add a new app JSON file with the dashboard configuration. This app JSON will enable the chart on the dashboard UI.
 
 1. Go to *System Administration*, same as before
 1. Select *Manage Apps*
 
-[[/Images/create-charts.9.png]]
+[[/uploads/create-charts.9.png]]
 
 1. Select *Add App Definition*
 
-[[/Images/create-charts.10.png]]
+[[/uploads/create-charts.10.png]]
 
 1. Enter the JSON in the *Definition field.*
 
@@ -133,7 +133,7 @@ The most important part of this file is ‘fragmentConfig’ part and its fields
 
 After saving the new app, the chart will now be visible after entering a patient dashboard.
 
-[[/Images/create-charts.11.png]]
+[[/uploads/create-charts.11.png]]
 
 ## Adding a grouped chart
 
@@ -171,7 +171,7 @@ union select
 
 When executed It will return for example: 
 
-[[/Images/create-charts.12.png]]
+[[/uploads/create-charts.12.png]]
 
 As we can see in this type of graph our query should return possible results (responseAlias column), number of particular results (numberOfResponses columns), and values by which data should be grouped (weekNumber column). It is important that the query will return these three columns – how they are retrieved by the query from the database is totally up to the implementer and their requirements.
 
@@ -219,4 +219,4 @@ The chart should then show up on the patient dashboard:
 
 
 
-[[/Images/create-charts.13.png]]
+[[/uploads/create-charts.13.png]]

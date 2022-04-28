@@ -4,17 +4,17 @@
 
 Page allowing to manage user accounts is available from the "System Administration" page.
 
-[[/Images/admin2.1.png]]
+[[/uploads/admin2.1.png]]
 
 ### Adding a new account
 
 To add a new user account, you need to click the "Add New Account" button.
 
-[[/Images/admin2.2.png]]
+[[/uploads/admin2.2.png]]
 
 On this page, in the "Person Details" section, applicable person details need to be filled in.
 
-[[/Images/adminaccount1_1.png]]
+[[/uploads/adminaccount1_1.png]]
 
 #### User Account
 
@@ -24,7 +24,7 @@ It is possible to add multiple locations to one user by choosing different ones 
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login. Below is a list of checkboxes to mark representing capabilities that the user will have.
 
-[[/Images/adminaccount1_2.png]]
+[[/uploads/adminaccount1_2.png]]
 
 #### Specific accounts
 
@@ -40,15 +40,15 @@ To add specific accounts, certain details need to be specified during creating a
 
 **Note:** if applicable, while creating an admin user, the “Has Super User Privileges” checkbox in the capabilities section can be checked. The user with these privileges can, for example, see the details from the other locations (patients, their profiles, visits, etc.).
 
-[[/Images/adminaccount1_5.png]]
+[[/uploads/adminaccount1_5.png]]
 
 #### Provider Account
 
 To add a provider, you need to create the account first and then go to edit the account. Below you find the "Add Provider Account" button. After clicking this, the "Identifier" field needs to be filled in and the "Provider Role" should be chosen.
 
-[[/Images/adminaccount1_3.png]]
+[[/uploads/adminaccount1_3.png]]
 
-[[/Images/adminaccount1_4.png]]
+[[/uploads/adminaccount1_4.png]]
 
 ### Editing user account
 
@@ -58,7 +58,7 @@ Clicking the "pen" icon near an account opens it’s "Edit account" page. On the
 
 By clicking the “+” icon, another user account can be created. Added user account can be retired by clicking the “Retire” button.
 
-[[/Images/admin2.6.png]]
+[[/uploads/admin2.6.png]]
 
 Click the “Save” button to finish the edition.
 
@@ -68,11 +68,11 @@ More information about administering user accounts can be found on [the OpenMRS 
 
 In Advanced Administration, there is a “Manage Roles” link in the "Users" section. 
 
-[[/Images/admin2.7.png]]
+[[/uploads/admin2.7.png]]
 
 After clicking it, a user is redirected to the "Role Management" Page.
 
-[[/Images/admin2.8.png]]
+[[/uploads/admin2.8.png]]
 
 ### Adding New Role
 
@@ -80,13 +80,13 @@ By clicking the “Add Role” link, you can add a new role.
 
 On the "Add role" page, you need to fill in the “Role” and “Description” fields (role field is required) and choose some inherited roles. Inherited roles starting from “Application” represent capabilities on system administration’s manage account feature. Inherited roles starting from “Privilege Level:” represent privilege level on system administration’s manage account feature.
 
-[[/Images/admin2.9.png]]
+[[/uploads/admin2.9.png]]
 
 Each inherited role has some privileges, but you can also add privileges manually by marking appropriate checkboxes in the "Privileges" section.
 
 **Note:** privileges from inherited roles are visible only after the role is added).
 
-[[/Images/admin2.10.png]]
+[[/uploads/admin2.10.png]]
 
 After that, click the “Save Role” button at the bottom to add the Role.
 
@@ -94,9 +94,9 @@ After that, click the “Save Role” button at the bottom to add the Role.
 
 By clicking a link in the “Current Roles” table, you can edit a role which is represented in the link. After clicking the link, "Edit Role" page is displayed. On the "Edit Role" page, "Role description", "Inherited Roles" and "Privileges" can be changed. Privileges from Inherited Roles are greyed out and can’t be changed.
 
-[[/Images/admin2.11.png]]
+[[/uploads/admin2.11.png]]
 
-[[/Images/admin2.12.png]]
+[[/uploads/admin2.12.png]]
 
 After that, click “Save Role” button at the bottom to finish editing the Role.
 
@@ -104,7 +104,7 @@ After that, click “Save Role” button at the bottom to finish editing the Rol
 
 To delete a Role, you need to mark the checkbox on the left from the Role link and click the “Delete Selected Roles” button at the bottom. If there is a user in the system that has a particular Role, this Role cannot be deleted.
 
-[[/Images/admin2.13.png]]
+[[/uploads/admin2.13.png]]
 
 ## Pre-set roles/privileges
 

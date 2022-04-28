@@ -21,7 +21,7 @@ Admin can customize searching options for patients and caregivers.
 
 By default, only system generated identifier and name search are supported in the implementation. To enable more search options, a few adjustments have to be done.
 
-[[/Images/int1.8.png]]
+[[/uploads/int1.8.png]]
 
 On managing global properties, two of them need to be found and edited:
 
@@ -50,11 +50,11 @@ Consent validation is activated by default, but can be switched of by the system
 
 To access the "Global property", click the “Manage Global Properties” button on the admin panel”:
 
-[[/Images/int2.11.png]]
+[[/uploads/int2.11.png]]
 
 Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row:
 
-[[/Images/int2.12.png]]
+[[/uploads/int2.12.png]]
 
 On the edit global property page change value from “true” to “false” and save it. This action will remove consent validation for both patient and caregiver.
 
@@ -62,13 +62,13 @@ On the edit global property page change value from “true” to “false” and
 
 The default form of the adherence feedback graph is available at managing apps page. It’s a built-in app and it’s not customizable. It can be disabled by clicking the stop icon.
 
-[[/Images/int2.13.png]]
+[[/uploads/int2.13.png]]
 
 In order to add a new, customizable adherence feedback graph, the user needs to click the “Add App Definition” button at the top of the managing apps page. Fields should be implemented with the app id and json defining the new adherence feedback graph.
 
 **Note:** the app id has to be identical to the id from the json with definition.
 
-[[/Images/int2.14.png]]
+[[/uploads/int2.14.png]]
 
 Exemplary json with adherence feedback graph definition:
 
@@ -108,7 +108,7 @@ If the adherence feedback graph built-in app was not disabled, and a new adheren
 
 Below the exemplary adherence feedback graph that can emerge from added app:
 
-[[/Images/int2.15.png]]
+[[/uploads/int2.15.png]]
 
 ### Visits widget
 
@@ -156,13 +156,13 @@ Exemplary valued field input:
 
 The basic definition of concept, according to [OpenMRS Glossary](https://wiki.openmrs.org/display/docs/OpenMRS+Glossary), is “The fundamental unit of capturing clinical information within OpenMRS. Concepts represent a single idea and include both questions and answers. "cough", "address", "duration", and "yes" are a few examples.”To access this module, the user needs to go from System Administration to Advanced Administration, and from there choose applicable link to concepts subpage:
 
-[[/Images/int2.16.png]]
+[[/uploads/int2.16.png]]
 
 For more information see [OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Administering+Concepts).
 
 In the application, the user can find a few modules that use concepts. To search for desired concept, the user needs to provide id or partial name on the concept dictionary page. For example, search performed to find concepts connected with allergies:
 
-[[/Images/int2.17.png]]
+[[/uploads/int2.17.png]]
 
 The list of modules:
 

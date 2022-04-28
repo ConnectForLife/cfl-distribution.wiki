@@ -2,7 +2,7 @@
 
 At least one provider needs to be configured in order for call flows to be run. This is applicable even for the test runner. To access providers page, the admin user should click “Providers” button on the "Call flows" page:
 
-[[/Images/cf5.1.png]]
+[[/uploads/cf5.1.png]]
 
 ## Minimal configuration required
 
@@ -28,7 +28,7 @@ Next in the IVR template, you can use the key as a reference to the service inje
 
 Enter a name for the configuration and relevant services.
 
-[[/Images/cf5.2.png]]
+[[/uploads/cf5.2.png]]
 
 The outgoing call URI template is used to communicate with your IVR provider for outbound calls. If you have only inbound calls, this field can be left blank.
 
@@ -42,7 +42,7 @@ Replace the TOKEN with the outbound dialling token provided by voxeo.
 
 If IVR provider demands the request to be sent with headers and parameters embedded in body of the request, POST method of outgoing call HTTP should be selected.
 
-[[/Images/cf5.3.png]]
+[[/uploads/cf5.3.png]]
 
 You need to populate POST header parameters and POST parameters fields based on the IVR provider.
 
@@ -52,7 +52,7 @@ If you register test users in the system, that URL will take precedence over the
 
 The "Call flow" module comes with call queuing support.
 
-[[/Images/cf5.4.png]]
+[[/uploads/cf5.4.png]]
 
 To enable this, first identify the number of calls allowed at a time in your contract with yourIVR provider.
 
@@ -66,10 +66,10 @@ If all retry attempts are exhausted, you can also determine whether the call sho
 
 To delete a provider configuration, open the relevant provider and click on the x icon right to the configuration. 
 
-[[/Images/cf5.5.png]]
+[[/uploads/cf5.5.png]]
 
 This activity needs to be confirmed.
 
-[[/Images/cf5.6.png]]
+[[/uploads/cf5.6.png]]
 
 Be aware that at least one provider is required in order for calls to be tested either with the test runner or with a simulator.

@@ -10,7 +10,7 @@
 
 OpenMRS needs a way to access patient and caregiver records. To acquire that, search features for patient and caregiver records are available. Both of them are accessible from the homepage:
 
-[[/Images/int1.1.png]]
+[[/uploads/int1.1.png]]
 
 ## Patient search
 
@@ -18,7 +18,7 @@ A list of the recent patient searches from this user in the assigned location is
 
 The table provides basic information overview needed to recognize a desired patient.
 
-[[/Images/int1.2.png]]
+[[/uploads/int1.2.png]]
 
 When clicking on any field in a row, the user is redirected to the chosen patient dashboard.
 
@@ -29,9 +29,9 @@ The search field allows to filter records by:
 * phone number
 * ART number.
 
-[[/Images/int1.3.png]]
+[[/uploads/int1.3.png]]
 
-[[/Images/int1.4.png]]
+[[/uploads/int1.4.png]]
 
 The search feature looks in every mentioned above section (identifier, name, phone number and ART number) for provided input, so if the same sequence is available in more than one section, all fitting records will be displayed.
 
@@ -49,7 +49,7 @@ The table displays information about caregivers in the assigned location: the ID
 
 The pagination is enabled when more than 15 records are available on the list.
 
-[[/Images/int1.5.png]]
+[[/uploads/int1.5.png]]
 
 **Note:** If a caregiver on the list was registered as a patient and then added as a caregiver to another patient, his patient ID would be displayed on the “Identifier” column.
 
@@ -61,9 +61,9 @@ The search feature allows filtering records by:
 * name
 * phone number.
 
-[[/Images/int1.6.png]]
+[[/uploads/int1.6.png]]
 
-[[/Images/int1.7.png]]
+[[/uploads/int1.7.png]]
 
 The search term is checked against every column of the table, so if the same sentence is available in more than one column, all matching records will be displayed.
 

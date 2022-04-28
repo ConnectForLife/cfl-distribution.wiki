@@ -20,11 +20,11 @@ Removing the uuid from „cfl.supportedActorType” property results in not disp
 
 This property is responsible for the Person Identifier that is displayed on Caregiver Dashboard. It should be the same as Person Identifier on Person Attribute Management Page. To Get to the Person Attribute Management Page, you need to click “Manage Person Attribute Types” in the Person Section of the Advanced Administration Page.
 
-[[/Images/admin3.1.png]]
+[[/uploads/admin3.1.png]]
 
 On the Person Attribute Management Page you can see the Person Identifier link.
 
-[[/Images/admin3.2.png]]
+[[/uploads/admin3.2.png]]
 
 When clicking on the link you should see the uuid which is the same as „cfl.person.attribute.identifier”, If its value is empty, the Caregiver identifier on both Caregiver Overview and Caregiver Dashboard is not shown.
 

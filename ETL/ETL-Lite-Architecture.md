@@ -2,7 +2,7 @@
 
 The architecture of the ETL-Lite module is as depicted in the figure.
 
-[[/Images/etl3.1.png]]
+[[/uploads/etl3.1.png]]
 
 For the system to work, at the least one database and one mapping needs to be configured.
 

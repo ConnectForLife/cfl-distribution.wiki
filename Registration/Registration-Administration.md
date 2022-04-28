@@ -11,21 +11,21 @@
 
 Both register apps are available from the "System Administration" page on the "Manage apps" page.
 
-[[/Images/reg24.png]]
+[[/uploads/reg24.png]]
 
 Registration forms are built-in apps and are not customizable. To provide a changed registration form, built-in app has to be stopped by the “stop” icon and a new app needs to be created.
 
-[[/Images/reg25.png]]
+[[/uploads/reg25.png]]
 
 ### Adding a new registration app
 
 At the top of managing apps page, the user can find the “Add App Definition” button which allows to add a new, customizable app to the implementation:
 
-[[/Images/reg26.png]]
+[[/uploads/reg26.png]]
 
 This button sends to the page allowing to add a new app, in this case, registration app:
 
-[[/Images/reg27.png]]
+[[/uploads/reg27.png]]
 
 In the definition field, json with the created app needs to be put, the app ID should be the same as the one provided in json definition (check the screenshot above).
 
@@ -222,11 +222,11 @@ Consent validation is activated by default, but by the suitable global property 
 
 To access global property, click “Manage Global Properties” button on the admin panel:
 
-[[/Images/reg28.png]]
+[[/uploads/reg28.png]]
 
 Next, find “message.consent.validation” on the list and click the "pen" icon in the property’s row:
 
-[[/Images/reg29.png]]
+[[/uploads/reg29.png]]
 
 On the edit global property page change value from “true” to “false” and save it. This action will remove consent validation for both patient and caregiver.
 
@@ -258,13 +258,13 @@ For example, Aadhar number available in this implementation, includes UUID for t
 	
 Managing patients identifiers is available from advanced administration page in patients' section:
 
-[[/Images/reg29.1.png]]
+[[/uploads/reg29.1.png]]
 
 
-[[/Images/reg30.png]]
+[[/uploads/reg30.png]]
 
 Manage identifier types page consists of a list of created identifier types that can be used in the OpenMRS implementation. This page allows creating a new identifier type as well.
 
 Mentioned Aadhar number is implemented with regex format. UUID for this patient identifier is marked on the screenshot below:
 
-[[/Images/reg31.png]]
+[[/uploads/reg31.png]]

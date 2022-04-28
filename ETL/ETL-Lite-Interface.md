@@ -2,17 +2,17 @@
 
 To access ETL module user should be logged as an admin and click “ETL Lite” button on system administration page:
 
-[[/Images/etl5.1.png]]
+[[/uploads/etl5.1.png]]
 
 The ETL-Lite interface consists of two tabs, a Settings tab, where an administrator can create databases as well as configure services and a Mappings tab used to configure the actual ETL process.
 
-[[/Images/etl5.2.png]]
+[[/uploads/etl5.2.png]]
 
 ## Settings
 
 The Settings tab is used to configure services as well as create databases.Click on Add Database to add a database source.
 
-[[/Images/etl5.3.png]]
+[[/uploads/etl5.3.png]]
 
 When you choose the type of the database, the JDBC URL and the Test Query fields will be auto-populated based on the chosen database.
 
@@ -30,7 +30,7 @@ The Mappings tab is used to configure the ETL process. You need at least one dat
 
 Click on Add ETL Mapping to add a new mapping.
 
-[[/Images/etl5.4.png]]
+[[/uploads/etl5.4.png]]
 
 For more information on how to create mappings, refer the Process page.
 

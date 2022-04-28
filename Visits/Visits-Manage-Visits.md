@@ -4,7 +4,7 @@ The Access to the “Visits” module is available from the patient’s dashboar
 * dedicated widget
 * general actions panel
 
-[[/Images/vis2.1.png]]
+[[/uploads/vis2.1.png]]
 
 The user is redirected to the "Manage Visits" page, where a table with scheduled visits is available. This table provides brief information about visits in the past and in the future, including: 
 
@@ -17,7 +17,7 @@ The user is redirected to the "Manage Visits" page, where a table with scheduled
 
 The "Schedule Visit” button is available as well. It redirects to the page allowing to schedule a new visit. 
 
-[[/Images/vis2.2.png]]
+[[/uploads/vis2.2.png]]
 
 ## Scheduling a new visit
 
@@ -29,13 +29,13 @@ Visit date and visit type are required to successfully schedule a visit.
 
 The “Save” button causes scheduling a visit and the “Cancel” button redirects back to the "Manage Visit" page without scheduling any visit.
 
-[[/Images/vis2.3.png]]
+[[/uploads/vis2.3.png]]
 
 ### Planned date
 
 This field includes the date picker allowing to choose the date for the visit the user wants to schedule. It is allowed to schedule visit in the past.
 
-[[/Images/vis2.4.png]]
+[[/uploads/vis2.4.png]]
 
 ### Visit time
 
@@ -47,7 +47,7 @@ This field is optional.
 
 Available visit times:
 
-[[/Images/vis2.5.png]]
+[[/uploads/vis2.5.png]]
 
 ### Visit location
 
@@ -59,7 +59,7 @@ This field is optional.
 
 Exemplary locations:
 
-[[/Images/vis2.6.png]]
+[[/uploads/vis2.6.png]]
 
 ### Visit types
 
@@ -67,7 +67,7 @@ A visit can have one of three visit types: follow-up, sputum collection, medicin
 
 More information about visit types presented below can be found in the [[visit notes section|Visits-Notes]].
 
-[[/Images/vis2.7.png]]
+[[/uploads/vis2.7.png]]
 
 Visit types can be added, edited and removed. For more information check the “Managing visit types” chapter in the [[“Administration” section|Visits-Administration]].
 
@@ -79,7 +79,7 @@ Elements available on this page are similar to those in the scheduling visit pag
 
 The “Save” button causes saving provided changes and “Cancel” button redirects back to managing visits page without changes.
 
-[[/Images/vis2.8.png]]
+[[/uploads/vis2.8.png]]
 
 ### Visit statuses
 
@@ -89,18 +89,18 @@ The status changes to MISSED automatically after one day passes from the date of
 
 Statuses can be added, changed and deleted by the Application administrator (see “Visits statuses” chapter in [[“Administration” section|Visits-Administration]]).
 
-[[/Images/vis2.9.png]]
+[[/uploads/vis2.9.png]]
 
 Visit can also be changed to OCCURED by adding a visit note (see the [[visit notes section|Visits-Notes]] for details)
 
-[[/Images/vis2.10.png]]
+[[/uploads/vis2.10.png]]
 
 ## Deleting a scheduled visit
 
 To delete a scheduled visit you need to click the “x” icon in the row of the visit you want to remove.
 
-[[/Images/vis2.11.png]]
+[[/uploads/vis2.11.png]]
 
 After clicking the “x” icon, the confirmation dialog with “NO” and “YES” buttons is displayed.
 
-[[/Images/vis2.12.png]]
+[[/uploads/vis2.12.png]]

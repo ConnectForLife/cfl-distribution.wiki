@@ -10,19 +10,19 @@ More information about the Metadata Sharing module can be found on [the OpenMRS 
 
 To export metadata, you need to go to "Export metadata” from "Advanced Administration".
 
-[[/Images/admin8.1.png]]
+[[/uploads/admin8.1.png]]
 
 To create a metadata package you, need to click the "Create Package” button. 
 
-[[/Images/admin8.2.png]]
+[[/uploads/admin8.2.png]]
 
 Create package page should be displayed.
 
-[[/Images/admin8.3.png]]
+[[/uploads/admin8.3.png]]
 
 Fill in the fields and click the "Next” button at the bottom. The "Select items to export” section is shown with the "Add metadata to package” button. After clicking this button, you can add items to the package. 
 
-[[/Images/admin8.4.png]]
+[[/uploads/admin8.4.png]]
 
 From each item, you can choose export elements:
 
@@ -32,16 +32,16 @@ From each item, you can choose export elements:
 
 To add metadata, you need to mark a checkbox on its left side. After marking all the desired metadata, click "Save" to add them. 
 
-[[/Images/admin8.5.png]]
+[[/uploads/admin8.5.png]]
 
 Selected item should be displayed in reviewed items with the rest of the links. Click the “Export” button to finish exporting the package. 
 
-[[/Images/admin8.6.png]]
+[[/uploads/admin8.6.png]]
 
 Task details appear with information that the export is completed. 
 
-[[/Images/admin8.7.png]]
+[[/uploads/admin8.7.png]]
 
 You can see the exported package by clicking the "Package” link. On the package summary page, you can download the package, create its new version or delete it.
 
-[[/Images/admin8.8.png]]
+[[/uploads/admin8.8.png]]

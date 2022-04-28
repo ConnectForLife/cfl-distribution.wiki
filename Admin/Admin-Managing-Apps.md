@@ -8,7 +8,7 @@ More information about OpenMRS apps can be found here:
 * [App Framework - Step by Step  Tutorial](https://wiki.openmrs.org/display/docs/App+Framework+Step+by+Step+Tutorial) 
 * [App Framework Module](https://wiki.openmrs.org/display/docs/App+Framework+Module) 
 
-[[/Images/admin6.1.png]]
+[[/uploads/admin6.1.png]]
 
 ## Added apps
 
@@ -47,34 +47,34 @@ Below you can find a list of the built-in apps provided with implementation.
 
 Apps can be enabled by clicking the "play" icon and, on the other side, can be disabled by clicking the "stop" icon. Information about app status is displayed in the table.
 
-[[/Images/admin6.2.png]]
+[[/uploads/admin6.2.png]]
 
 ## Adding a new App
 
 To add a new app, you need to click the "Add App Definition” button at the top. 
 
-[[/Images/admin6.3.png]]
+[[/uploads/admin6.3.png]]
 
 Add app definition screen appears with two fields – app ID and definition. To the app ID, you should provide an id that will identify the app. In an app, a definition is implemented in an appropriate json defining app actions. Created app is custom-defined and can be edited.
 
-[[/Images/admin6.4.png]]
+[[/uploads/admin6.4.png]]
 
 ## Editing Apps
 
 Custom defined apps are editable. You can edit an app by clicking the "pen" icon in the app definition row.
 
-[[/Images/admin6.5.png]]
+[[/uploads/admin6.5.png]]
 
 Edit app definition page displays with editable app definition field where changes can be provided.
 
-[[/Images/admin6.6.png]]
+[[/uploads/admin6.6.png]]
 
 ## Deleting Apps
 
 Custom-defined apps can be deleted by clicking the "X” icon in the row of the app.
 
-[[/Images/admin6.7.png]]
+[[/uploads/admin6.7.png]]
 
 Deleting the app needs to be confirmed.
 
-[[/Images/admin6.8.png]]
+[[/uploads/admin6.8.png]]

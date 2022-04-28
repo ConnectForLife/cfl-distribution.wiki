@@ -6,7 +6,7 @@ In order to use the module to send text messages, you need to configure it to co
 
 To access this page, you need to click the “Settings” button on the "SMS" panel.
 
-[[/Images/sms3.1.png]]
+[[/uploads/sms3.1.png]]
 
 An SMS service provider is a business entity that provides SMS messaging services but is not a mobile network operator. It
  acts as a middleman between mobile network operators and SMS service users. SMS service providers are also known as SMS
@@ -37,9 +37,9 @@ Depending on the SMS service you use, the required fields will differ and their 
 
 Remember to save the configuration before moving on.
 
-[[/Images/sms3.2.png]]
+[[/uploads/sms3.2.png]]
 
-[[/Images/sms3.3.png]]
+[[/uploads/sms3.3.png]]
 
 You can also use this screen to import JSON files of configuration templates for additional providers. 
 
@@ -193,7 +193,7 @@ The example below shows the script with static response to any message from any 
 
     { "message": "Thank you for your message. If you have questions please contact your caregiver." }
 
-[[/Images/sms3.4.png]]
+[[/uploads/sms3.4.png]]
 
 To any message received by the system, a following message will be sent:
 
@@ -220,4 +220,4 @@ The Automatic Response Script will render different JSON based on whether the ph
     { "message": "I'm sorry, we don't recognize your phone number." }
     #end
 
-[[/Images/sms3.5.png]]
+[[/uploads/sms3.5.png]]

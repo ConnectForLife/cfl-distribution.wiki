@@ -17,7 +17,7 @@ Modeling call flows is best demonstrated with a real example.
 
 To open call flows designer, click the “Designer” button on the module panel:
 
-[[/Images/cf6.1.png]]
+[[/uploads/cf6.1.png]]
 
 ### Requirements
 
@@ -29,11 +29,11 @@ Explore the call flow interface to get familiar with the elements of the interfa
 
 On the call flow "Designer" page, click the “Create” button.
 
-[[/Images/cf6.2.png]]
+[[/uploads/cf6.2.png]]
 
 In the name field, enter the name of the flow, for example “CalculatorFlow”, and click the “Add Interaction” button to add an interaction.
 
-[[/Images/cf6.3.png]]
+[[/uploads/cf6.3.png]]
 
 **Tip:** It’s a best practice to title case flow names to distinguish them from variables which typically start with a lowercase character.
 
@@ -43,13 +43,13 @@ The “Add Interaction” button added a pair of nodes. The first node is the us
 
 Enter the name of the node, for example, “entry” and click “+ Form”, followed by “+TTS”. TTS refers to text to speech that allows to greet the caller with a message. Enter the message as shown in the screenshot below.
 
-[[/Images/cf6.4.png]]
+[[/uploads/cf6.4.png]]
 
 You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the callflow model and generates the content of the user node. Check out renderers for more information.
 
 Since we want the caller to enter their preference for addition or multiplication, we need to add a field element. In the entry node, click the “+ Field” button. Enter field as operator and text as in the figure and watch the vxml interface as you type.
 
-[[/Images/cf6.5.png]]
+[[/uploads/cf6.5.png]]
 
 The field interface is a lot more involved than the TTS interface. A designer can configure the field name, whether the input should be asked in the form of voice or DTMF.
 
@@ -69,13 +69,13 @@ In the second node, the server node, enter the name of the step as entry-handler
 	
 	|debug|
 
-[[/Images/cf6.6.png]]
+[[/uploads/cf6.6.png]]
 
 **Tip:** It’s a good practice to name the server nodes with a “-handler” suffix to the respective user node’s name. For example: “entry” and “entry-handler”, “addition” and “addition-handler”.
 
 Click the “Add Interaction” button again to add another pair of nodes. In the first node, enter the name “debug”. Click “+ Form” followed by “+ TTS” and enter the following content as on the screenshot.
 
-[[/Images/cf6.7.png]]
+[[/uploads/cf6.7.png]]
 
 Leave the corresponding server node blank and click the “Save" button.
 
@@ -87,7 +87,7 @@ The test call flow interface is inspired by chat applications as a call flow can
 
 The input box at the bottom is where we provide input to the test call flow. Enter "1" and press “Send”. The input is immediately sent to the server node, which doesn’t do much other than jump to the debug node, and that in turn prints out all the incoming parameters available as part of the $params variable.
 
-[[/Images/cf6.8.png]]
+[[/uploads/cf6.8.png]]
 
 Once control reached the debug node, the call flow is terminated. It is indicated by the fact that the input box is disabled.
 
@@ -99,44 +99,44 @@ We had provided “|debug|” in the entry-handler. The | sign indicates a pipel
 
 As a fun experiment, try making the content of entry-handler as |entry-handler| to indicate that it should jump back to itself repeatedly and save the callflow and test it. The "Test Call Flow" should clearly indicate the error.
 
-[[/Images/cf6.9.png]]
+[[/uploads/cf6.9.png]]
 
-[[/Images/cf6.10.png]]
+[[/uploads/cf6.10.png]]
 
 ## Handling conditionals 
 
 Now that at entry-handler we are aware of the operator, let’s store the operator in the Call Flow state and ask for operands. Enter the following content in the entry-handler. Here we are attempting to ask for operands if the caller had chosen a correct operator, otherwise we ask the caller to re-enter a correct operator. 
 
-[[/Images/cf6.11.png]]
+[[/uploads/cf6.11.png]]
 
 Click the “Add Interaction” button a couple of times and create the “reenter-operator” node with a field that asks for the operator again: 
 
-[[/Images/cf6.12.png]]
+[[/uploads/cf6.12.png]]
 
 The renter-operator-handler node simply redirects back to entry-handler, which checks whether the operator is a valid operator all over again. 
 
-[[/Images/cf6.13.png]]
+[[/uploads/cf6.13.png]]
 
 The “ask-operands” node with two fields that asks for the first operand.
 Note that the type of the field is listed as number here: 
 
-[[/Images/cf6.14.png]]
+[[/uploads/cf6.14.png]]
 
 And the second operand: 
 
-[[/Images/cf6.15.png]]
+[[/uploads/cf6.15.png]]
 
 The "ask-operands-handler" is where we perform our actual logic. 
 
-[[/Images/cf6.16.png]]
+[[/uploads/cf6.16.png]]
 
 We redirected to an |answer| node from our |ask-operands-handler|. Click on “Add Interaction” again and click on “+ Form” and “+ TTS” to speak out the result to the user. 
 
-[[/Images/cf6.17.png]]
+[[/uploads/cf6.17.png]]
 
 Click the “Save” to save the call flow.
 
-[[/Images/cf6.18.png]]
+[[/uploads/cf6.18.png]]
 
 ## Call flows mastery 
 

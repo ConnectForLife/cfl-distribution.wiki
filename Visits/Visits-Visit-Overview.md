@@ -16,4 +16,4 @@ It is filled in with the data of visits for all the patients from the current lo
 
 The "Visit Overview" page also contains the search field. It allows searching visits by patient name and ID.
 
-[[/Images/vis4.1.png]]
+[[/uploads/vis4.1.png]]

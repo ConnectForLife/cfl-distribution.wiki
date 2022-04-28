@@ -6,7 +6,7 @@ In order to send a test SMS message using the OpenMRS user interface, follow the
 
 First, from the "SMS" panel, click the “Send” button
 
-[[/Images/sms2.1.png]]
+[[/uploads/sms2.1.png]]
 
 * Select which configuration you want to use – each configuration represent an SMS provider configured in the system.
 * Select your delivery time from presented options – it is possible to set a delay.
@@ -15,7 +15,7 @@ First, from the "SMS" panel, click the “Send” button
 * Add custom parameters field to override or add lacking provider’s settings. It’s non-mandatory and admissible in a form key:value, for example: parameter:test.
 * Click on the Send button.
 
-[[/Images/sms2.2.png]]
+[[/uploads/sms2.2.png]]
 
 Following these steps should result in text messages being sent to the specified recipients. You can check the status of each message delivery in the SMS Logs.
 

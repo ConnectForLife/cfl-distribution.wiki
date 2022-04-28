@@ -40,11 +40,11 @@ On the home page, click on the "Find patient record" button and select a patient
 2. widgets,
 3. general actions panel.
 
-[[/Images/int2.1.png]]
+[[/uploads/int2.1.png]]
 
 **Note:** If the patient is assigned as a caregiver to another patient, the link to this profile is available from the dashboard:
 
-[[/Images/int2.2.png]]
+[[/uploads/int2.2.png]]
 
 See [caregiver dashboard documentation](#caregiver-dashboard) for further information.
 
@@ -73,7 +73,7 @@ Information displayed on widgets reflects provided data to the Patient Profile.
 * "Allergies" widget shows allergies (see [[allergies module documentation|Patient-and-Caregiver-Interface-Allergies]]
 * "Adherence feedback graph" reflects patient’s answers to adherence report daily service (if scheduled). Answers can be displayed by week or month (see “Adherence feedback graph” chapter in [[“Administration” section|Patient-and-Caregiver-Interface-Administration]]. Exemplary graph:
 
-	[[/Images/int2.3.png]]
+	[[/uploads/int2.3.png]]
 
 * "Patient flags" widget draws attention to issues that can be alarming. Exemplary flags:
 	* No consent - this flag is raised if consent is not given
@@ -94,7 +94,7 @@ General actions panel consists of the links to navigate to the different modules
 
 The element allows editing patient information. It is a form consistent with registration form, including the same set of sections, in the same order. The difference is that the user can skip the sections freely since all of them are already filled in.
 
-[[/Images/int2.4.png]]
+[[/uploads/int2.4.png]]
 
 All of the provided changes are applied after saving the edit profile form. To save this form, the user needs to click on the“Confirm” button in the “Confirm” section.
 
@@ -140,7 +140,7 @@ This link causes patient removal from the system – that means that all of the 
 
 After clicking “Delete Patient”, the confirmation dialog appears. At this point the user can cancel this process or confirm this. To successfully confirm patient removal, the reason for deletion needs to be provided.
 
-[[/Images/int2.5.png]]
+[[/uploads/int2.5.png]]
 
 ##### Initiate call
 
@@ -164,11 +164,11 @@ After clicking the desired caregiver from the "Search caregiver" page, the user 
 2. widgets,
 3. general actions panel.
 
-[[/Images/int2.6.png]]
+[[/uploads/int2.6.png]]
 
 **Note:** for patient assigned as a caregiver for another patient, the link to patient dashboard is available:
 
-[[/Images/int2.7.png]]
+[[/uploads/int2.7.png]]
 
 #### Header
 
@@ -193,7 +193,7 @@ The information displayed on widgets reflect provided data.
 * The "Family" widget is populated from relatives' section in register form and edit profile form (see [[patient register section, caregiver register section|Registration]] and edit profile section below)
 * The "Adherence feedback graph" reflects his/her patient’s answers to adherence report daily service (if scheduled). Answers can be displayed by week or month (see“Adherence feedback graph” chapter in [[“Administration” section|Patient-and-Caregiver-Interface-Administration]]). Exemplary graph:
 
-	[[/Images/int2.8.png]]
+	[[/uploads/int2.8.png]]
 	
 * Messages widget shows the best contact time scheduled for caregiver and patient(s) under his care.
 
@@ -207,7 +207,7 @@ The "General actions" panel consists of links to the modules that are needed to 
 
 The element allows editing caregiver information. It is a form consistent with the registration form, including the same set of sections, in the same order. The difference is that the user can skip the sections freely since all of them are already filled in.
 
-[[/Images/int2.9.png]]
+[[/uploads/int2.9.png]]
 
 All of the provided changes are applied after saving editing caregiver profile form. To save this form, the user needs to click on “Confirm” button in the “Confirm” section.
 
@@ -227,7 +227,7 @@ This link causes caregiver removal from the system – that means that all of th
 
 After clicking “Delete Caregiver” the confirmation dialog appears. At this point the user can cancel this process or confirm this. To successfully confirm caregiver removal, the reason needs to be provided.
 
-[[/Images/int2.10.png]]
+[[/uploads/int2.10.png]]
 
 ##### Initiate call
 

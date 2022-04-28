@@ -8,21 +8,21 @@ Patients can be enrolled to available programs –that means that they could be 
 
 Access to the "Programs" module is available from the dedicated widget on patient’s dashboard:
 
-[[/Images/int5.1.png]]
+[[/uploads/int5.1.png]]
 
 Clicking the "+" icon shows dropdown with available programs. The user can choose the desired program and enroll the patient to it.
 
 **Note:** the "+" icon is not displayed if the patient is enrolled to the program.
 
-[[/Images/int5.2.png]]
+[[/uploads/int5.2.png]]
 
 “Enroll” button sends the userto the program page, where the details can be provided:
 
-[[/Images/int5.3.png]]
+[[/uploads/int5.3.png]]
 
 This “Enroll” button opens applicable fields, read to fill-in:
 
-[[/Images/int5.4.png]]
+[[/uploads/int5.4.png]]
 
 There are a few limitations to mentioned fields while providing information:
 
@@ -38,17 +38,17 @@ After enrolling patient with “Not on treatment” or “Treatment completed”
 
 **Note:** date of enrolling to the program in this situation will be limited between previous enrollment and performing activity date.
 
-[[/Images/int5.5.png]]
+[[/uploads/int5.5.png]]
 
 After enrolling patient to the program with “On treatment” status, the actual program information is displayed and editable by pencil icon. Completed programs information is editable as well:
 
-[[/Images/int5.6.png]]
+[[/uploads/int5.6.png]]
 
 **Note:** active program is displayed on the recent position on previous history section as well.
 
 Information about programs enrollment is displayed on the dedicated widget:
 
-[[/Images/int5.7.png]]
+[[/uploads/int5.7.png]]
 
 **Note:** patient can be enrolled to only one program at a time –so + icon won’t be available if patient is enrolled.
 

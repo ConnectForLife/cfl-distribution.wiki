@@ -32,7 +32,7 @@ Note that this is highly prone to SQL injection attacks. Using BIND variables al
 
 Each mapping also comes with a configurable CRON expression to run the mapping periodically. At the scheduled time, the entire ETL process of that mapping will be executed.
 
-[[/Images/etl7.1.png]]
+[[/uploads/etl7.1.png]]
 
 For this to be really effective, typically you would need one of two conditions to be fulfilled.
 

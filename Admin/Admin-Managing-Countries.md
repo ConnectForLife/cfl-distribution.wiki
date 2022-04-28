@@ -4,7 +4,7 @@
 
 To go to the manage countries, navigate to "System Administration", then to "Advanced Administration". Under "CFL Module", you find the manage countries page.
 
-[[/Images/adminmanagecountries1_1.png]]
+[[/uploads/adminmanagecountries1_1.png]]
 
 ### Adding a new country
 
@@ -16,11 +16,11 @@ There are two ways to add a country:
 
 To add a new country, you need to click the "Add New Country" button.
 
-[[/Images/adminmanagecountries1_2.png]]
+[[/uploads/adminmanagecountries1_2.png]]
 
 On this page, in the "Country name" section, country name needs to be filled in. You also have option to add clusters (e.g. state, regions, provinces) to the location. You have to seperate them by a comma if you add multiple clusters to one country.
 
-[[/Images/adminmanagecountries1_3.png]]
+[[/uploads/adminmanagecountries1_3.png]]
 
 #### Upload file with countries
 
@@ -35,26 +35,26 @@ India: Asam, Goa, Kerala
 In the example, two countries will be created if they don't exist already (US and India). The clusters will be added to the countries and if the country already existed, overwrite the clusters.
 
 
-[[/Images/adminmanagecountries1_4.png]]
+[[/uploads/adminmanagecountries1_4.png]]
 
 ### Edit a existing country
 
 To edit a existing country, you need to click the "Edit" button next to the country you want to edit.
 
-[[/Images/adminmanagecountries1_2.png]]
+[[/uploads/adminmanagecountries1_2.png]]
 
 On this page, in the "Country name" section, country name can be changed. You also have option to add or change the clusters (e.g. state, regions, provinces) to the location. You have to seperate them by a comma if you add multiple clusters to one country. 
 
 When you press the "Save" button, the old record will be changed to the new data that has been entered. 
 
-[[/Images/adminmanagecountries1_5.png]]
+[[/uploads/adminmanagecountries1_5.png]]
 
 Removed clusters will be set to "retired". You can also edit the country when you click on the countries name and then at the top navigation bar "edit".
 
-[[/Images/adminmanagecountries1_6.png]]
+[[/uploads/adminmanagecountries1_6.png]]
 
 This edit page has much more options for editting and allows you to delete the country if necessary. You can also set different names for the country depending on the language.
 
-[[/Images/adminmanagecountries1_7.png]]
+[[/uploads/adminmanagecountries1_7.png]]
 
 

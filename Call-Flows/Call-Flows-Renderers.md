@@ -6,7 +6,7 @@ The call flows module ships with two sample renderers for Voice XML and CCXML an
 
 To access the "Renderers" page, the admin user should click the “Renderers” button on the "Call flows" page:
 
-[[/Images/cf7.1.png]]
+[[/uploads/cf7.1.png]]
 
 ## Adding a renderer
 
@@ -20,7 +20,7 @@ Enter the file extension for the renderer, for example: vxml or ccxml and click 
 
 A new tab with the renderer will be created.
 
-[[/Images/cf7.2.png]]
+[[/uploads/cf7.2.png]]
 
 ### Building the renderer template
 
@@ -116,11 +116,11 @@ A renderer for a FieldElement could be more involved. Refer the sample renderer 
 
 The renderer is by default ON for all nodes of a call flow. This means that manual edits in the template section of a call flow will be lost, the moment the modeling information is changed.
 
-[[/Images/cf7.3.png]]
+[[/uploads/cf7.3.png]]
 
 For specific nodes, an individual renderer needs to be turned off, the same can be done in the "Designer" by clicking the * icon. Click again to toggle. 
 
-[[/Images/cf7.4.png]]
+[[/uploads/cf7.4.png]]
 
 If the renderer is OFF, automation generation will not happen and the Underscore JS template will not be used. The content can then be manually edited to include features that you are not able to build with the call flows module. 
 

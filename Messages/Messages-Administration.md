@@ -19,9 +19,9 @@ The Caregiver is an OpenMRS relation configured as usable in this context throug
 
 Managing relationship types can be accessed from the Advanced System Administration page. 
 
-[[/Images/mes16.png]]
+[[/uploads/mes16.png]]
 
-[[/Images/mes17.png]]
+[[/uploads/mes17.png]]
 
 Each Caregiver can be related to numerous patients (eg. a mother can be the Caregiver for multiple children) and can have different messages schedules for every related Patient. The purpose of registering a Caregiver is to be able to reach not only the Patients, but also people responsible for them (Patients can be incapable of taking good care of themselves in multiple scenarios).
 
@@ -40,7 +40,7 @@ How to get to the Administration messages view:
 2. Click on the System Administration button
 3. Click on the Messages button
 
-[[/Images/mes18.png]]
+[[/uploads/mes18.png]]
 
 Messages Administration view includes:
 
@@ -48,7 +48,7 @@ Messages Administration view includes:
 * Best contact time for patients, caregivers and other relations (time picker)
 * Tabs with available messages types where you set the global defaults same as at the patient level
 
-[[/Images/mes19.png]]
+[[/uploads/mes19.png]]
 
 One difference between messages settings in the Application administrator view and the Patient view is the form of the “Other” option in the End date of sending messages section.
 
@@ -498,10 +498,10 @@ Consent validation is activated by default, but by the suitable global property 
 
 To access global property, click “Manage Global Properties” button on the admin panel:
 
-[[/Images/mes20.png]]
+[[/uploads/mes20.png]]
 
 Next, find “message.consent.validation” on the list and click pen icon in the property’s row:
 
-[[/Images/mes21.png]]
+[[/uploads/mes21.png]]
 
 On the edit global property page change value from “true” to “false” and save it. This action will remove consent validation for both patient and caregiver.

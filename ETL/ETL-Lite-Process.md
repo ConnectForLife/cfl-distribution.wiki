@@ -54,15 +54,15 @@ We’ll now use the ETL-Lite module to setup a mapping to perform this transform
 
 In the Settings tab, click on Add Database and setup the source database to point to our OpenMRS database and click on Save to save the setting. Once saved, ensure that the test connectivity to the source database is successful by clicking on the Test button.
 
-[[/Images/etl6.1.png]]
+[[/uploads/etl6.1.png]]
 
 ## Extract
 
 In the Mappings tab, click on Add ETL Mapping to create a new mapping.
 
-[[/Images/etl6.2.png]]
+[[/uploads/etl6.2.png]]
 
-[[/Images/etl6.3.png]]
+[[/uploads/etl6.3.png]]
 
 Choose the source as the source created in the earlier step and provide the SQL in Query (Extract) to create the resulting table.
 
@@ -160,7 +160,7 @@ Since we have done just a pass-through of the extracted data, wesee that the res
 This transformation creates a new map, goes through each row of the table input from SQL, and puts it’s values into created mapping.
 We get the transformed output in the application
 
-[[/Images/etl6.4.png]]
+[[/uploads/etl6.4.png]]
 
 ## Load
 

@@ -94,7 +94,7 @@ The above parameters are adjustable manually for every particular patient’s me
 
 This Calendar Overview screen displays all the scheduled messages regarding a selected Patient. The first tab of the Calendar, which is selected by default, shows all the messages sent directlyto the Patient. If the Patient has Caregivers, their message schedules regarding this Patient are placed in the following tabs of the Calendar. 
 
-[[/Images/mes1.png]]
+[[/uploads/mes1.png]]
 
 #### Page content
 
@@ -146,11 +146,11 @@ The purpose of best contact time functionality is to establish the exact time of
 
 The Time zone is depicted in a 24-hour format and is customizable for the application administrator. This best contact time is displayed below the patient/caregiver header on the Calendar Overview page, Manage messages page, and Messages settings page.
 
-[[/Images/mes1.1.png]]
+[[/uploads/mes1.1.png]]
 
 The message schedule as well as the best contact time are always displayed in the Time zone set for the system by the application administrator. If you preview the data from the location using a different time zone than the one set for the system, the notification is presented in the Calendar Overview, Manage message pages. Exemplary notification:
 
-[[/Images/mes2.png]]
+[[/uploads/mes2.png]]
 
 #### Edit messages
 
@@ -177,7 +177,7 @@ If Caregivers are enabled, the same settings need to be configured for each Care
 
 Parameters to set:
 
-[[/Images/mes3.png]]
+[[/uploads/mes3.png]]
 
 ##### Setting adherence report weekly
 
@@ -196,7 +196,7 @@ If Caregivers are enabled, the same settings need to be configured for each care
 
 Parameters to set:
 
-[[/Images/mes4.png]]
+[[/uploads/mes4.png]]
 
 ##### Setting adherence feedback
 
@@ -237,7 +237,7 @@ A new patient is registered and activated. Adherence report daily via call IVR i
 
 Parameters to set:
 
-[[/Images/mes5.png]]
+[[/uploads/mes5.png]]
 
 ##### Setting health tips
 
@@ -258,7 +258,7 @@ Available Health tips categories:
 
 Parameters to set:
 
-[[/Images/mes6.png]]
+[[/uploads/mes6.png]]
 
 ##### Setting visit reminder
 
@@ -270,30 +270,30 @@ By default, Visit reminders are scheduled 7 days and 1 day before a planned visi
 
 Parameters to set:
 
-[[/Images/mes7.png]]
+[[/uploads/mes7.png]]
 
 
 ### Scheduling messages - step by step
 
 This section explains in detail how to schedule messages for a Patient for the first time when their message schedule is created. 
 
-[[/Images/mes8.png]]
+[[/uploads/mes8.png]]
 
 #### Step 1 - Patient dashboard
 
-[[/Images/mes9.png]]
+[[/uploads/mes9.png]]
 
 In the Patient Dashboard page, select Messages link in the right General Actions menu. The link navigates to the Calendar Overview page.
 
 #### Step 2 - Calendar overview
 
-[[/Images/mes10.png]]
+[[/uploads/mes10.png]]
 
 In the Calendar Overview page, click the Manage Message button. The button navigates to the Manage Messages page.
 
 #### Step 3 - Manage messages, best contact time
 
-[[/Images/mes11.png]]
+[[/uploads/mes11.png]]
 
 On the manage messages page, the Best Contact Time is chosen from the time picker (1.). It is important to click the “Save” button (2.) before changing the page to save the chosen contact time.
 
@@ -305,7 +305,7 @@ Pen icons navigate to the messages settings (3.). Icons are placed accordingly, 
 
 #### Step 4 - Edit messages
 
-[[/Images/mes12.png]]
+[[/uploads/mes12.png]]
 
 From this page, the user can set desired settings for the chosen message type.
 
@@ -394,7 +394,7 @@ The above parameters are adjustable manually for every particular Caregiver’s 
 
 The Caregiver’s Calendar Overview screen displays all the scheduled messages that a Caregiver receives about each of their Patient. The message schedule for each Patient is stored in a separate tab visible on the Calendar Overview screen. A Caregiver can have multiple Patients assigned.
 
-[[/Images/mes13.png]]
+[[/uploads/mes13.png]]
 
 #### Page content
 
@@ -442,7 +442,7 @@ The user can set the best contact time for a Caregiver. A default best contact t
 
 The purpose of best contact time functionality is to establish the exact time of delivering scheduled messages to Caregivers. If both call and SMS are scheduled for the same day, both should be received at the same time. If different message types are scheduled at the same time eg. an adherence report daily and a health tip, they will be played in the same call or send as text at the same time. 
 
-[[/Images/mes14.png]]
+[[/uploads/mes14.png]]
 
 ##### Time zone
 
@@ -450,7 +450,7 @@ The Time zone is depicted in a 24-hour format and is customizable for the applic
 
 The message schedule as well as the best contact time are always displayed in the Time zone set for the system by the application administrator. If you preview the data from the location using a different time zone than the one set for the system, the notification is presented in the Calendar Overview, Manage message pages. Exemplary notification:
 
-[[/Images/mes15.png]]
+[[/uploads/mes15.png]]
 
 #### Edit messages
 

@@ -8,7 +8,7 @@ Connect For Life allows two-way commincation with WhatsApp that will respond to 
 
 If a number, that doesn't not exist in Connect For Life, sends a message to the predefined number, you will receive the standard response "I'm sorry, we don't recognize your phone number.". This default message can be customized.
 
-[[/Images/messagetwoway1_1.png]]
+[[/uploads/messagetwoway1_1.png]]
 
 ## Message from number that exists in Connect For Life
 
@@ -21,7 +21,7 @@ If an answer is not recognised in the defined respons script, a standard default
 
 If the answer is recognised the linked respons will be send back to the user.
 
-[[/Images/messagetwoway1_2.png]]
+[[/uploads/messagetwoway1_2.png]]
 
 
 

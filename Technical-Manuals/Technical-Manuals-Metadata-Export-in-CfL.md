@@ -18,7 +18,7 @@ The following chapter shows the basics of how to export and import metadata obje
 
 The metadata package export page allows the creation of an export package and contains an overview of an already created packages. The page is available at Advanced Administration view, Metadata Sharing section, the Export Metadata link.
 
-[[/Images/Metadata-export.1.png]]
+[[/uploads/Metadata-export.1.png]]
 
 
 
@@ -30,9 +30,9 @@ The configuration of an export package informs system what objects to export and
 
 1. At the Metadata Export page, click “Create Package” action, decide upon Name and Description of the package, it cannot be changed later. Click “Next” button to continue to the second step.
 
-[[/Images/Metadata-export.2.png]]
+[[/uploads/Metadata-export.2.png]]
 
-[[/Images/Metadata-export.3.png]]
+[[/uploads/Metadata-export.3.png]]
 
 1. In the second step, you decide which objects need to be included in the package. Clicking “Add metadata to package” button shows the list of all object categories which can be exported, to select objects for export click one of: 
    1. “Add all” – adds all objects of the given category; 
@@ -42,15 +42,15 @@ The configuration of an export package informs system what objects to export and
 The list of all CfL-relevant objects is covered in chapter “CfL Metadata”. The most users should choose 2nd option (**Warning**: Always use 1st option for Role category!).
 After all objects you want to export are added, click “Export” to begin the last step.
 
-[[/Images/Metadata-export.4.png]]
-[[/Images/Metadata-export.5.png]]
+[[/uploads/Metadata-export.4.png]]
+[[/uploads/Metadata-export.5.png]]
 
 
 
 1. At the last step, the page shows progress of the package export process. It will also show any errors encountered during the export process. Once export completes, the creation of an export package is concluded.
 
 
-[[/Images/Metadata-export.6.png]]
+[[/uploads/Metadata-export.6.png]]
 
 
 
@@ -64,7 +64,7 @@ To get the package immediately after export completes, click the “package” l
 
 To get the package later, navigate to the Metadata Module export page, select the package you want to download by clicking its name. It will redirect you to the package’s overview page, then click on the download icon.
 
-[[/Images/Metadata-export.7.png]]
+[[/uploads/Metadata-export.7.png]]
 
 ## Import package
 
@@ -77,20 +77,20 @@ The import process consists of four steps:
 1. Navigate to the Metadata Sharing import page. Click the “Import package” button, use the “Choose” button to select a file to import, click the “Next” button. On the following page, you can review the basic information about the package. Click “Next” to continue to the next step.
 1. At the second step, you decide on the mode of the import to make. Each type is described on the page. For details, check the original documentation of the Metadata Sharing module, for the most use cases select “From Master” option and click “Next” to continue to the next step.
 
-[[/Images/Metadata-export.8.png]]
-[[/Images/Metadata-export.9.png]]
+[[/uploads/Metadata-export.8.png]]
+[[/uploads/Metadata-export.9.png]]
 
-[[/Images/Metadata-export.10.png]]
+[[/uploads/Metadata-export.10.png]]
 
 1. At the third step, you can customize the import mode (**Warning**: If you’re import contains Location or PersonAttributeType, it is advised to use “Omit” option at the “Exact Match” section). 
    Check the “Skip Assessing” option and click the “Next” button.
    1. Optionally, leaving the “Skip Assessing” option unchecked leads the user to the page which shows an overview of all individual objects which will be imported into the system and their respective import mode (whether it’s a new object or edited object) and allows to customize the import for each individual object.
 
-[[/Images/Metadata-export.11.png]]
+[[/uploads/Metadata-export.11.png]]
 
 1. The last page shows the progress of the package import process once it completes the package import is concluded.
 
-[[/Images/Metadata-export.12.png]]
+[[/uploads/Metadata-export.12.png]]
 
 
 

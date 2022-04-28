@@ -31,7 +31,7 @@ The CFL distribution recommended using the docker to host and maintain the distr
 
 Example of dockerized architecture:
 
-[[/Images/dev1.1.png]]
+[[/uploads/dev1.1.png]]
 
 Docker is a multiplatform tool you should be able to execute this instruction on your operating systems (if you will had the issue with some of docker command please check docker documentation for instance there is information about how to use docker on Windows OS https://docs.docker.com/docker-for-windows/).
 

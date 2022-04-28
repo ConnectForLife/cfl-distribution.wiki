@@ -11,19 +11,19 @@ Access to the "Allergies" module is available from the patient’s dashboard:
 * dedicated widget
 * general actions panel.
 
-[[/Images/int3.1.png]]
+[[/uploads/int3.1.png]]
 
 After clicking the "pen" icon on the "Allergies" widget or allergies link on the "General actions" panel, the user is sent to "Allergies" module page. Information provided here will be displayed on the widget.
 
-[[/Images/int3.2.png]]
+[[/uploads/int3.2.png]]
 
 The “No known allergy” button informs the user that the patient has not been diagnosed with any allergy, and that information is displayed on the widget:
 
-[[/Images/int3.3.png]]
+[[/uploads/int3.3.png]]
 
 The “Add new allergy” button sends the user to the page, where the allergy and its effect can be provided:
 
-[[/Images/int3.4.png]]
+[[/uploads/int3.4.png]]
 
 1. Allergens are grouped into 3 categories
 	* drugs
@@ -37,13 +37,13 @@ Every accessing this page by clicking the “Add new allergy” button allows th
 
 After saving allergy information, the user is sent to main allergy page, where all of the provided information is displayed in the form of the table:
 
-[[/Images/int3.5.png]]
+[[/uploads/int3.5.png]]
 
 From this page, allergies can be edited and removed by clicking applicable icon (pen or x) in the allergy's row.
 
 By “Return” button, the user is sent back to the Patient’s dashboard. Added allergies are displayed on the allergies’ widget:
 
-[[/Images/int3.6.png]]
+[[/uploads/int3.6.png]]
 
 ## Administration
 
