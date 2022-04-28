@@ -23,5 +23,3 @@ System Administration was designed by OpenMRS to migrate some of these administr
 Advanced administration is an OpenMRS core app used to configure all of the OpenMRS modules and functionalities. To enter advanced administration you need to click the “Advanced Administration” button on the "System Administration" page.
 
 [[/uploads/admin1.2.png]] 
-
-[[/uploads/preview02.png]] 
