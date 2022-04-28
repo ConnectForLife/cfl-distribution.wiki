@@ -1,8 +1,8 @@
-[Home](/Home)
+[Home](./Home)
 <details>
 <summary>Administration</summary>
 
-* [[Configuration|Admin/Admin-Config]]
+* [[Configuration|Admin-Config]]
 * [[Managing User Account and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[Global Properties|Admin-Global-Properties]]
 * [[Relationships|Admin-Relationships]]
