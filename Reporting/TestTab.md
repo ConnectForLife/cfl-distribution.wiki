@@ -5,3 +5,5 @@
 ***You can deleted this page after 01/08/2022***
 
 New page
+
+[[/uploads/Test1.1.png]]
