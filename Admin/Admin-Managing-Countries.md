@@ -43,7 +43,7 @@ To edit an existing country, you need to click the "Edit" button next to the cou
 
 [[/uploads/adminmanagecountries1_2b.png]]
 
-On this page, in the "Country name" section, country name can be changed. You also have option to add or change the clusters (e.g. state, regions, provinces) to the location. You have to seperate them by a comma if you add multiple clusters to one country. 
+On this page, in the "Country name" section, country name can be changed and in the "Country code" section, country code can be changed. You also have option to add or change the clusters (e.g. state, regions, provinces) to the location. You have to seperate them by a comma if you add multiple clusters to one country. 
 
 When you press the "Save" button, the old record will be changed to the new data that has been entered. 
 
