@@ -36,6 +36,10 @@ This property is responsible for managing overview reports (Home Page -> Reports
 
 This property is responsible for determining which identifier is shown as a caregiver id. In the Patient section of the Advanced Administration Page, there is a Manage Patient Identifier Sourceslink. After clicking it, [Manage Patient Identifier Sources Page](https://wiki.openmrs.org/display/docs/Administering+Patient+Identifiers) appears. When clicking „display” button near chosen identifier, it’s source page is displayed. The value from the "First Identifier Base” field is the one that should be put in „cfl.person.identifier.source” to make the chosen identifier appear.
 
+*cfl.environment
+
+This property is responsible for determining wheather cfl logo and message "welocme to connect for life" should be shown on login page or not. When value is set to Staging(irrespective of case of letters) logo is hiden and message changes to "Welcome".
+
 * security.allowedFailedLoginsBeforeLockout
 
 This property is responsible for determining Maximum number of failed logins allowed after which user is locked out.
