@@ -18,7 +18,7 @@ To add a new country, you need to click the "Add New Country" button.
 
 [[/uploads/adminmanagecountries1_2b.png]]
 
-On this page, in the "Country name" section, country name needs to be filled in. In the "Country code" section, a country codee can be filled in. You also have the option to add clusters (e.g. state, regions, provinces) to the location. You have to seperate them by a comma if you add multiple clusters to one country.
+On this page, in the "Country name" section, country name needs to be filled in. In the "Country code" section, a country code can be filled in. You also have the option to add clusters (e.g. state, regions, provinces) to the location. You have to seperate them by a comma if you add multiple clusters to one country.
 
 [[/uploads/adminmanagecountries1_3.png]]
 
