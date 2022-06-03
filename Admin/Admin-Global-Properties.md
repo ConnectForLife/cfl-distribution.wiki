@@ -38,4 +38,4 @@ This property is responsible for determining which identifier is shown as a care
 
 * security.unlockAccountWaitingTime
 
-This property is responsible for determining Amount of time user has to wait to get his account unlock after locking it due to multiple invalid username or password.
+This property is responsible for determining Amount of time(value should be in mins) user has to wait to get his account unlock after locking it due to multiple invalid username or password.
