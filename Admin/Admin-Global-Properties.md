@@ -36,7 +36,7 @@ This property is responsible for managing overview reports (Home Page -> Reports
 
 This property is responsible for determining which identifier is shown as a caregiver id. In the Patient section of the Advanced Administration Page, there is a Manage Patient Identifier Sourceslink. After clicking it, [Manage Patient Identifier Sources Page](https://wiki.openmrs.org/display/docs/Administering+Patient+Identifiers) appears. When clicking „display” button near chosen identifier, it’s source page is displayed. The value from the "First Identifier Base” field is the one that should be put in „cfl.person.identifier.source” to make the chosen identifier appear.
 
-*security.allowedFailedLoginsBeforeLockout
+* security.allowedFailedLoginsBeforeLockout
 
 This property is responsible for determining Maximum number of failed logins allowed after which user is locked out.
 
