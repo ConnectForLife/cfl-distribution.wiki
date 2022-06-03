@@ -38,7 +38,7 @@ This property is responsible for determining which identifier is shown as a care
 
 * cfl.environment
 
-This property is responsible for determining wheather cfl logo and message "welocme to connect for life" should be shown on login page or not. When value is set to 'Staging'(irrespective of case) logo is hiden and message "Welcome" is displayed.
+This property is responsible for determining wheather cfl logo and message "Welcome to Connect for Life" should be shown on login page or not. When value is set to 'Staging' (irrespective of case) logo is hidden and welcome-message is displayed.
 
 * security.allowedFailedLoginsBeforeLockout
 
