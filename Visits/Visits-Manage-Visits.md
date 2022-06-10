@@ -1,4 +1,4 @@
-# Manage visits
+# Managing Visits
 
 The Access to the “Visits” module is available from the patient’s dashboard:
 * dedicated widget

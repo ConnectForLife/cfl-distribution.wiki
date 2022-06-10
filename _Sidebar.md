@@ -94,7 +94,7 @@
 <summary>Visits</summary>
 
 * [[Visits Module|Visits-Module]]
-* [[Manage Visits|Visits-Manage-Visits]]
+* [[Managing Visits|Visits-Manage-Visits]]
 * [[Visit Notes|Visits-Notes]]
 * [[Visits Overview|Visits-Visit-Overview]]
 * [[Visits Administration|Visits-Administration]]
