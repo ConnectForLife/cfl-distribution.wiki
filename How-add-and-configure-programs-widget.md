@@ -1,4 +1,4 @@
-# How add and configure program widgets
+# How add and configure programs widget
 
 Programs widget is displayed on the patient's dashboard. The widget displays all available programs in our system to which
 the patient can be enrolled. It can be enabled, disabled, edited or deleted via related app definition (System Administration -> Manage Apps).  
