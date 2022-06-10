@@ -2,7 +2,7 @@
 
 ## Two-way communication with WhatsApp
 
-Connect For Life allows two-way commincation with WhatsApp that will respond to messages send out to a predefined number which will connect to the application. For WhatsApp you need a WhatsApp business account or a sandbox environment to receive the messages. For more information on how to set this up, please refer to the technical manual regarding messaging.
+Connect For Life allows two-way comminucation with WhatsApp that will respond to messages send out to a predefined number which will connect to the application. For WhatsApp you need a WhatsApp business account or a sandbox environment to receive the messages. For more information on how to set this up, please refer to the technical manual regarding messaging.
 
 ## Message from number not recognized in Connect For Life
 
