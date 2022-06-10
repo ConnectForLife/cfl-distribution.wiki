@@ -1,4 +1,4 @@
-# Conditions module
+# Conditions Module
 
 ## Introduction
 
