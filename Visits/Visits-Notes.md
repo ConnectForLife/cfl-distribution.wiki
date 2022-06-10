@@ -1,4 +1,4 @@
-# Visit notes
+# Visit Notes
 
 The "Visit note" can be added after clicking the "stethoscope" icon in a row of a chosen visit on the "Manage Visits" page. Visit note form depends on the selected visit type. There are 3 visit types available by default, and each of them has a matching visit note template.
 
