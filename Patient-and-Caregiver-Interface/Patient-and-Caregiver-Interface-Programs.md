@@ -1,4 +1,4 @@
-# Programs module
+# Programs Module
 
 ## Introduction
 
