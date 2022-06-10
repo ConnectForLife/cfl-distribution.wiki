@@ -1,4 +1,4 @@
-# Metadata sharing
+# Metadata Sharing
 
 The metadata sharing module allows the exchange of all kinds of metadata (concepts, HTML forms, locations, roles, programs, etc.) between different OpenMRS installations. It supports metadata defined in the core as well as in modules provided appropriate handlers are registered. Conflicts between local and incoming metadata can be identified and resolved. The module can be used through both an API, and a web interface both.
 
