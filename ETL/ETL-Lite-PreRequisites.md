@@ -1,6 +1,6 @@
-# PreRequisites
+# Prerequisites
 
-The following pre-requisite skills are required to work with the ETL-Lite module.
+The following prerequisite skills are required to work with the ETL-Lite module.
 
 ## Structured Query Language (SQL)
 
