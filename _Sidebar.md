@@ -3,8 +3,8 @@
 <summary>Administration</summary>
 * [[Configuration|Admin-Config]]
 * [[Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[Global Properties|Admin-Global-Properties]]
-* [[Relationships|Admin-Relationships]]
+* [[Managing Global Properties|Admin-Global-Properties]]
+* [[Managing Relationships|Admin-Relationships]]
 * [[Managing Persons|Admin-Managing-Persons]]
 * [[Managing Apps|Admin-Managing-Apps]]
 * [[Managing Locations|Admin-Managing-Locations]]
