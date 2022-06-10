@@ -75,8 +75,8 @@
 <details>
 <summary>Reports</summary>
 
-* [[Configure reports|Reporting-ExcelTemplates]]
-* [[Configure report UI|Reporting-ReportInUI]]
+* [[Configure Reports|Reporting-ExcelTemplates]]
+* [[Configure Report UI|Reporting-ReportInUI]]
 * [[Test|TestTab]]
 </details>
 

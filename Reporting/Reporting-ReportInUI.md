@@ -1,4 +1,4 @@
-# Reports in OpenMRS UI
+# Configure Report UI
 
 ## Configuration in OpenMRS
 
