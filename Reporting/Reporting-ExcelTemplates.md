@@ -1,4 +1,4 @@
-# Reports and Excel Templates in OpenMRS
+# Configure Reports
 
 ## Configuration in OpenMRS
 
