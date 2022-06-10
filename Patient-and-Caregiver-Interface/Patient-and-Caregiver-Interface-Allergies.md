@@ -1,4 +1,4 @@
-# Allergies module
+# Allergies Module
 
 ## Introduction
 
