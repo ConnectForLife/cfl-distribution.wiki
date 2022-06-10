@@ -1,4 +1,4 @@
-# Visits module
+# Visits Module
 
 ## Table of contents
 
