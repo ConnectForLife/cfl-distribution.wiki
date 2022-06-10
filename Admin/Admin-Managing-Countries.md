@@ -1,4 +1,4 @@
-# Managing countries
+# Managing Countries
 
 ## Managing countries
 
