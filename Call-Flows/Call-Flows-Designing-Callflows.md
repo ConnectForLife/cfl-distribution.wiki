@@ -1,4 +1,4 @@
-# Designing Callflows
+# Designing Call Flows
 
 Designing a call flow in the system involves the following steps:
 
@@ -45,7 +45,7 @@ Enter the name of the node, for example, “entry” and click “+ Form”, fol
 
 [[/uploads/cf6.4.png]]
 
-You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the callflow model and generates the content of the user node. Check out renderers for more information.
+You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the call flow model and generates the content of the user node. Check out renderers for more information.
 
 Since we want the caller to enter their preference for addition or multiplication, we need to add a field element. In the entry node, click the “+ Field” button. Enter field as operator and text as in the figure and watch the vxml interface as you type.
 
@@ -97,7 +97,7 @@ We had provided “|debug|” in the entry-handler. The | sign indicates a pipel
 
 **Caution:** If you aren’t careful, you can easily invent cyclic loops and crash the server. The call flow prevents this by allowing a maximum of 20 jumps.
 
-As a fun experiment, try making the content of entry-handler as |entry-handler| to indicate that it should jump back to itself repeatedly and save the callflow and test it. The "Test Call Flow" should clearly indicate the error.
+As a fun experiment, try making the content of entry-handler as |entry-handler| to indicate that it should jump back to itself repeatedly and save the call flow and test it. The "Test Call Flow" should clearly indicate the error.
 
 [[/uploads/cf6.9.png]]
 
