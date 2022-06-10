@@ -1,4 +1,4 @@
-# Administration
+# Visits Administration
 
 ## Managing visit types
 
