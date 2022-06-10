@@ -10,8 +10,7 @@ If patient is already enrolled to the program and patient program is still activ
 icons will be visible. Pencil icon to the edit the details of program and cross icon to the discontinuation a program. 
 
 Apart from these two icons, if patient has an active program, label with start date and 'Current' text will be visible e.g.
-20.Jan.2022 - Current. If patient's program is complected then ENROLL button will be visible again and possible to enroll 
-to the program again. 
+20.Jan.2022 - Current. If patient's program is completed then label with start and stop date and pencil icon are visible. Clicking pencil icon user is redirect to the program form where treatment history is available. When the user adds a new treatment for a patient then program is re-activated.
 
 ## How to configure everything to work properly?
 
