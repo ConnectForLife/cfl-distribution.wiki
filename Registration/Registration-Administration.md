@@ -1,4 +1,4 @@
-# Registration - Administration
+# Registration Administration
 
 ## Table of contents
 
