@@ -1,4 +1,4 @@
-# Searching feature
+# Searching Feature Guide
 
 ## Table of contents
 
