@@ -1,4 +1,4 @@
-# Patient and caregiver dashboards
+# Dashboards Guide
 
 ## Table of contents
 
