@@ -2,12 +2,12 @@
 
 ## Subpages
 
-* [[Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
-* [[Global Properties|Admin-Global-Properties]]
+* [[Managing User Accounts And Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[Managing Global Properties|Admin-Global-Properties]]
 * [[Managing Relationships|Admin-Relationships]]
 * [[Managing Persons|Admin-Managing-Persons]]
 * [[Managing Apps|Admin-Managing-Apps]]
-* [[Manage Locations|Admin-Managing-Locations]]
+* [[Managing Locations|Admin-Managing-Locations]]
 * [[Metadata Sharing|Admin-Metadata-Sharing]]
 
 ## Initial statement
