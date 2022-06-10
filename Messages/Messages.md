@@ -1,4 +1,4 @@
-# Messages module
+# Messages Module
 
 ## Table of contents
 
