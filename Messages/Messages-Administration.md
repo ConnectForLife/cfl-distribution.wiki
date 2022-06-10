@@ -1,4 +1,4 @@
-# Messages - Administration
+# Messages Administration
 
 ## Table of contents
 
