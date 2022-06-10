@@ -1,4 +1,4 @@
-# SMS settings
+# SMS Settings
 
 ## SMS provider configuration
 
