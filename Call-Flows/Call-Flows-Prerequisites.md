@@ -1,6 +1,6 @@
-# Pre-Requisites 
+# Prerequisites 
 
-This section indicates the pre-requisite skills required for configuring callflows. 
+This section indicates the prerequisite skills required for configuring callflows. 
 
 The following technical skills are required to be able to work with the "Call Flows" module effectively. 
 
