@@ -1,4 +1,4 @@
-# Visit overview
+# Visit Overview
 
 To access the "Visit Overview" page, you need to click the "Visit Overview” button on the Homepage. 
 
