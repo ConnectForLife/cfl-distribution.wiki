@@ -1,4 +1,4 @@
-# Manage Locations
+# Managing Locations
 
 Locations settings are available from the "Configure Metadata" page. Once in the "Configure Metadata" page, go to "Manage Locations" link
 
