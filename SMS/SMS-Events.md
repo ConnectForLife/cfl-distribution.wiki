@@ -1,4 +1,4 @@
-# SMS events
+# SMS Events
 
 ## SMS module API
 
