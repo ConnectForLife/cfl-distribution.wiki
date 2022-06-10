@@ -1,4 +1,4 @@
-# The CFL distribution installation guide
+# Installation Guide
 
 ## Table of contents
 
