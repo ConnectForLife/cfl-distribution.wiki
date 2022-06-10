@@ -1,4 +1,4 @@
-# Call flows
+# Introduction
 
 The call flows module is used to configure callflows for your application on the OpenMRS implementation.
 
