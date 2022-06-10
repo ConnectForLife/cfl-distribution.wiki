@@ -1,4 +1,4 @@
-# Managing relationships
+# Managing Relationships
 
 To manage a "Relationship Type" you need to go to "Manage Relationship Types" in the "Person" section of the "Advanced Administration" page.
 
