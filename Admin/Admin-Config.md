@@ -1,4 +1,4 @@
-# Administration and configuration
+# Configuration
 
 ## Subpages
 
