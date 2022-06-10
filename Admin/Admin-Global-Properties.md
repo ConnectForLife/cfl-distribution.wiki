@@ -1,4 +1,4 @@
-# Global Properties
+# Managing Global Properties
 
 OpenMRS allows Users to set global properties (without restarting or recompiling the application), which are configuration variables that the User can set via "System Administration". To access, you need to click on „Manage Global Properties”. For accessing it from Advanced Administration,  click the "Advanced Settings” link in the "Maintenance” section. OpenMRS provides a way to add custom configuration in the form of key-value pairs.
 
