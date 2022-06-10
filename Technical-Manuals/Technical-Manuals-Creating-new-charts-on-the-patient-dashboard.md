@@ -1,4 +1,4 @@
-# Creating new charts on the patient dashboard – how to do it?
+# Creating new charts on the patient dashboard
 
 ## Custom charts in the patient dashboard
 
