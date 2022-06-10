@@ -2,7 +2,7 @@
 <details>
 <summary>Administration</summary>
 * [[Configuration|Admin-Config]]
-* [[Managing User Account and Roles|Admin-Managing-User-Accounts-and-Roles]]
+* [[Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[Global Properties|Admin-Global-Properties]]
 * [[Relationships|Admin-Relationships]]
 * [[Managing Persons|Admin-Managing-Persons]]
