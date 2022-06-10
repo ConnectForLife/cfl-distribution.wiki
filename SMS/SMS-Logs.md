@@ -1,4 +1,4 @@
-# SMS logs
+# SMS Logs
 
 SMS Logs module enables tracking all SMS messages sent through Connect For Life application.
 
