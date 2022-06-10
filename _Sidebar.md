@@ -1,7 +1,7 @@
 [Home](./Home)
 <details>
 <summary>Administration</summary>
-
+<summary>Administration1</summary>
 * [[Configuration|Admin-Config]]
 * [[Managing User Account and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[Global Properties|Admin-Global-Properties]]
