@@ -19,6 +19,9 @@ On this page, in the "Person Details" section, applicable person details need to
 #### User Account
 
 To add the account, "username", "Locations", "User Role" and "password" fields are mandatory.
+
+[[/uploads/adminaccount1_2.png]]
+
 Username must be between 2 and 50 characters and only letters, digits, '.', '-', and '_' are allowed.
 It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox.
 The user role will determine the type of account:
@@ -32,8 +35,6 @@ The user role will determine the type of account:
 Password needs to be at least 8 characters long, and it should have at least one uppercase, one lowercase, one digit and, optionally, special char. Password should be retyped in the “Confirm Password” field. The user account location also should be chosen.
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login. Below is a list of checkboxes to mark representing capabilities that the user will have.
-
-[[/uploads/adminaccount1_2.png]]
 
 ### Editing user account
 
