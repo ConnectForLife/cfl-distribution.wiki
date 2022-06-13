@@ -18,37 +18,22 @@ On this page, in the "Person Details" section, applicable person details need to
 
 #### User Account
 
-To add the account, "username", "Locations", "User Role" and "password" fields are mandatory. Password needs to be at least 8 characters long, and it should have at least one uppercase, one lowercase, one digit and, optionally, special char. Password should be retyped in the “Confirm Password” field. The user account location also should be chosen.
-
+To add the account, "username", "Locations", "User Role" and "password" fields are mandatory.
+Username must be between 2 and 50 characters and only letters, digits, '.', '-', and '_' are allowed.
 It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox.
+The user role will determine the type of account:
+
+|     |  User Role
+| --- | --- |
+| Admin | System Developer |
+| Doctor | Privilege Level: Doctor |
+| Analyst | Privilege Level: Analyst |
+
+Password needs to be at least 8 characters long, and it should have at least one uppercase, one lowercase, one digit and, optionally, special char. Password should be retyped in the “Confirm Password” field. The user account location also should be chosen.
 
 If the "Force Password Change" checkbox is checked, password change is required after the first login. Below is a list of checkboxes to mark representing capabilities that the user will have.
 
 [[/uploads/adminaccount1_2.png]]
-
-#### Specific accounts
-
-To add specific accounts, certain details need to be specified during creating an account:
-
-|     |  Privilege Level | Provider Role |
-| --- | --- | --- |
-| Admin | Full | - |
-| Doctor | Doctor | Clinical Doctor |
-| Analyst | Analyst | - |
-
-**Note:** while creating a doctor account, the user has to add a provider account with “Clinical Doctor” provider role to fully operate on the doctor account. Omitting this step may result in a lack of access to patient and caregiver registration or adding visit notes feature.
-
-**Note:** if applicable, while creating an admin user, the “Has Super User Privileges” checkbox in the capabilities section can be checked. The user with these privileges can, for example, see the details from the other locations (patients, their profiles, visits, etc.).
-
-[[/uploads/adminaccount1_5.png]]
-
-#### Provider Account
-
-To add a provider, you need to create the account first and then go to edit the account. Below you find the "Add Provider Account" button. After clicking this, the "Identifier" field needs to be filled in and the "Provider Role" should be chosen.
-
-[[/uploads/adminaccount1_3.png]]
-
-[[/uploads/adminaccount1_4.png]]
 
 ### Editing user account
 
