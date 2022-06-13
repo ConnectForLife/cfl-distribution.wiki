@@ -24,7 +24,7 @@ To edit a location, you need to click on one of the pencil icons of existing loc
 
 [[/uploads/adminlocation2_1.png]]
 
- After filling in the fields, click the "Save Location” button to confirm your changes.
+After filling in the fields, click the "Save Location” button to confirm your changes.
 
 ## Delete location
 
@@ -34,7 +34,7 @@ Location can be deleted in 2 ways:
 	* retire a location
 	* delete a location permanently
 
-To Retire a location, you need to click the cross icon "Delete". As a result of this action, the location is still visible on the "Location management" page, but it’s not available from the location dropdown list on the homepage. You can also add the reason in the textbox. You can restore the location later by click the arrow icon "Restore". To delete a location permanently, you need to click the trashcan icon "Delete Forever” . After that, a location is deleted permanently and can’t be brought back.
+To Retire a location, you need to click the cross icon "Delete". As a result of this action, the location is still visible on the "Location management" page, but it’s not available from the location dropdown list on the homepage. You can also add the reason in the textbox. You can restore the location later by click the arrow icon "Restore". To delete a location permanently, you need to click the trashcan icon "Delete Forever” . After that, a location is deleted permanently and can’t be brought back. Locations which are already in use cannot be deleted forever.
 
 [[/uploads/adminlocation3_1.png]]
 
