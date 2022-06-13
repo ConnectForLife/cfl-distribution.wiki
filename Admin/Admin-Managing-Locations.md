@@ -34,7 +34,9 @@ Location can be deleted in 2 ways:
 	* retire a location
 	* delete a location permanently
 
-To Retire a location, you need to click the cross icon "Delete". As a result of this action, the location is still visible on the "Location management" page, but it’s not available from the location dropdown list on the homepage. You can also add the reason in the textbox. You can restore the location later by click the arrow icon "Restore". To delete a location permanently, you need to click the trashcan icon "Delete Forever” . After that, a location is deleted permanently and can’t be brought back. Locations which are already in use cannot be deleted forever.
+To Retire a location, you need to click the cross icon "Delete". As a result of this action, the location is still visible on the "Location management" page, but it’s not available from the location dropdown list on the homepage. You can also add the reason in the textbox. You can restore the location later by click the arrow icon "Restore". To delete a location permanently, you need to click the trashcan icon "Delete Forever” . After that, a location is deleted permanently and can’t be brought back.
+
+**Note:** Locations in use cannot be deleted forever!
 
 [[/uploads/adminlocation3_1.png]]
 
@@ -48,7 +50,7 @@ To add a location tag, you need to click "Manage Location Tags" in the location 
 
 Click the "Add New Location Tag” link, fill in Name and Description and click "Save".
 
- Added Location Tag should be visible on the "Edit Location" page of each Location. Marking a checkbox near the location tag adds it to the location. This is currently only available in the legacy admin UI.
+Added Location Tag should be visible on the "Edit Location" page of each Location. Marking a checkbox near the location tag adds it to the location. This is currently only available in the legacy admin UI.
 
 Location Tags added to a particular location should be visible also on the "Location Management" page in the legacy admin UI.
 
@@ -58,7 +60,7 @@ Location Tags added to a particular location should be visible also on the "Loca
 
 ### Retire location tag
 
-To Retire a location Tag, you need to click the cross icon "Retire" of the location tag. Then, In the "Retire Location" section, you can fill in the reason and click the "Confirm” button.
+To Retire a location Tag, you need to click the cross icon "Retire" of the location tag. Then, in the "Retire Location" section, you can fill in the reason and click the "Confirm” button.
 
 [[/uploads/adminlocation4_1.png]]
 
@@ -88,7 +90,7 @@ In the example below we will create a new attribute of the boolean data type tog
 
 [[/uploads/adminlocation5_3.png]]
 
-If you then go "Manage Location" and create or edit a location, you will see the new attribute available in the list to be filled in;
+If you then go "Manage Location" and create or edit a location, you will see the new attribute available in the list to be filled in.
 
 [[/uploads/adminlocation5_4.png]]
 
@@ -98,6 +100,6 @@ If you then go "Manage Location" and create or edit a location, you will see the
 	* retire a location attributes
 	* delete a location attributes permanently
 
-To Retire a location attribute, you need to click the cross icon "Retire". As a result of this action, the location attribute is still visible on the "Manage Location Attribute Type" page, but it’s not available anymore in new/edit location page. You can also add the reason in the textbox. You can restore the location attribute later by click the arrow icon "Restore". To delete a location attribute permanently, you need to click the trashcan icon "Delete Forever” . After that, a location attribute is deleted permanently and can’t be brought back.
+To Retire a location attribute, you need to click the cross icon "Retire". As a result of this action, the location attribute is still visible on the "Manage Location Attribute Type" page, but it’s not available anymore in new/edit location page. You can also add the reason in the textbox. You can restore the location attribute later by click the arrow icon "Restore". To delete a location attribute permanently, you need to click the trashcan icon "Delete Forever”. After that, a location attribute is deleted permanently and can’t be brought back.
 
 [[/uploads/adminlocation5_1.png]]
