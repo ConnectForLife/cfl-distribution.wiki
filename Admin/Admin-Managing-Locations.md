@@ -12,7 +12,7 @@ To add a new location, you need to click the "Add Location” link on the "Manag
 
 After that, you are being redirected to the page where you can provide all of the needed data. After filling in the fields, click "Save Location” to add the location to the OpenMRS.
 
-[[/uploads/adminlocation1_3.png]]
+[[/uploads/adminlocation1_3.PNG]]
 
 After logging out and logging in again, added location should be available on the location dropdown list on the top right bar. It should also be available from other features using locations like e.g: manage visits or visits overview if a suitable location tag is added.
 
