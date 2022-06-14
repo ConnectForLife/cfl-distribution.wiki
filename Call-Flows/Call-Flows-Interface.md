@@ -6,7 +6,7 @@ This adds the ability to design the call flows and to configure the IVR provider
 
 [[/uploads/cf4.1.png]]
 
-## Main interface
+## Main Interface
 
 The main interface includes links to: 
 
