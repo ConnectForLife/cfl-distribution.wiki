@@ -16,9 +16,9 @@ Spring beans are the key concepts of the Spring Framework. These are backbone el
 * https://www.tutorialspoint.com/spring/spring_bean_definition.htm
 * https://docs.spring.io/spring-javaconfig/docs/1.0.0.m3/reference/html/creating-bean-definitions.html
 
-Each Spring Bean has assigned a unique identifier that can be used in the scope of the CallFlow module (the id can be found in the code spring application context definition). 
+Each Spring Bean has assigned a unique identifier that can be used in the scope of the Call Flow module (the id can be found in the code spring application context definition). 
 
-To use the Spring beans in the call flow you need to place the information about bean in the `Injected services map` in the scope of Call Flow provider configuration. This field store map of services that can be injected in IVR templates. Key is the name used in Velocity, Value is the id of Spring Bean you need. For instance:
+To use the Spring beans in the call flow you need to place the information about bean in the `Injected services map` in the scope of Call Flow provider configuration. This field stores a map of services that can be injected in IVR templates. Key is the name used in Velocity, Value is the id of Spring Bean you need. For instance:
 
 	"patientService:patientService,cflPersonService:cflPersonService,personService:personService,messagesService:messages.messagingService,openmrsContext:context,patientTemplateService:messages.patientTemplateService"
 

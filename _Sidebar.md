@@ -14,12 +14,13 @@
 
 <details>
 <summary>Call Flows</summary>
+
 * [[Introduction|Call-Flows-Intro]]
 * [[Prerequisites|Call-Flows-Prerequisites]]
 * [[Architecture|Call-Flows-Architecture]]
 * [[Interface|Call-Flows-Interface]]
-* [[Designer|Call-Flows-Designing-Callflows]]
 * [[Providers|Call-Flows-Providers]]
+* [[Designing Call Flows|Call-Flows-Designing-Callflows]]
 * [[Renderers|Call-Flows-Renderers]]
 * [[Troubleshooting|Call-Flows-Troubleshooting]]
 * [[FAQ|Call-Flows-FAQ]]
