@@ -18,12 +18,12 @@ Below are presented sequences of interactions that follow in a Voice XML based v
 2. The IVR Provider looks up its registry to determine the called number to an application mapping. 
 3. An HTTP request is made to our application URL: 
 
-   	http://{server}:{port}/openmrs/ws/callflows/in/{config}/flows/{flow}.vxml</br>
+   	http://{server}:{port}/openmrs/ws/callflows/in/{config}/flows/{flow}.vxml<br>
 
-	Where: </br>
-    {server}:{port} is the external host name and port of our server accessible over the internet and</br>
-    {config}: is one of our configured providers and</br>
-    {flow}: is the name of the call flow to invoke.</br>
+	Where:<br>
+    {server}:{port} is the external host name and port of our server accessible over the internet and<br>
+    {config}: is one of our configured providers and<br>
+    {flow}: is the name of the call flow to invoke.<br>
     
 	**Note: **Notice the “in” in the above URL that marks this URL as a request for an inbound call. The call flows module supports a similar URL to initiate an outbound call, if “in” is replaced by “out”.
 
@@ -32,8 +32,8 @@ Below are presented sequences of interactions that follow in a Voice XML based v
 6. Caller speaks his/her input voice or presses keys on the phone DTMF.
 7. IVR Provider passes the input in the form of request variables to our conversation continuation URL that has the form:
 
-	http://{server}:{port}/openmrs/ws/callflows/calls/{callId}.vxml </br>
-	Where: </br>
+	http://{server}:{port}/openmrs/ws/callflows/calls/{callId}.vxml <br>
+	Where: <br>
 	{callId} is a universally unique identifier UUID, that is unique for this call.
 
 8. The subsequent requests and responses continue to use the URL above, as the call flows module manages its own state, and determines how to conduct the conversation.
@@ -47,11 +47,11 @@ It’s also possible to create a pure CCXML based interaction without Voice XML 
 1. The caller calls a number which internally connects his call to the IVR Provider’s end.
 2. The IVR Provider looks up its registry to determine the called number to an application mapping.
 3. An HTTP request is made to application URL:
-	http://{server}:{port}/openmrs/ws/callflow /in/{config}/flows/{flow}.ccxml</br>
-	Where:</br>
-    {server}:{port} is the external host name and port of our server accessible over the internet and</br>
-    {config}: is one of our configured providers and</br>
-	{flow}: is the name of the call flow to invoke.</br>
+	http://{server}:{port}/openmrs/ws/callflow /in/{config}/flows/{flow}.ccxml<br>
+	Where:<br>
+    {server}:{port} is the external host name and port of our server accessible over the internet and<br>
+    {config}: is one of our configured providers and<br>
+	{flow}: is the name of the call flow to invoke.<br>
 	
 	**Note:** Notice the ccxml in the URL above. Replacing that with vxml triggers a Voice XML interaction instead.
 
