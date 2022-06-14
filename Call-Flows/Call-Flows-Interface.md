@@ -8,10 +8,8 @@ This adds the ability to design the call flows and to configure the IVR provider
 
 The interface includes links to:
 
-* [[Designer|Call-Flows-Designing-Callflows]] to create and model call flows 
-* [[Providers|Call-Flows-Providers]] to configure IVR provider information and to inject Spring services
-* [[Renderers|Call-Flows-Renderers]] to configure renderer templates that work in tandem with the call flow model in the designer view 
+* [[Designer|Call-Flows-Designing-Callflows]] to create and model call flows.
+* [[Providers|Call-Flows-Providers]] to configure IVR provider information and to inject Spring services.
+* [[Renderers|Call-Flows-Renderers]] to configure renderer templates that work in tandem with the call flow model in the designer view.
 
 [[/uploads/cf4.2.png]]
-
-The content of mentioned elements is presented later in the document. 
