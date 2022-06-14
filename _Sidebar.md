@@ -113,5 +113,7 @@
 </details>
 
 <details>
-[[Data Visualization|Data-Visualization]]
+<summary>Data Visualization</summary>
+
+* [[Data Visualization|Data-Visualization]]
 </details>
