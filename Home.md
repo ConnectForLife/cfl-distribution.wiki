@@ -3,7 +3,7 @@ Connect for Life™ (powered by Johnson & Johnson Global Public Health) is a com
 
 Connect for Life™ is a tailored distribution of OpenMRS. The platform enables increased patient and caregiver engagement through the use of basic mobile phones capabilities (e.g. SMS, IVR, WhatsApp) and empowers the patient with self-management possibilities. Connect for Life™   offers two-way communication and sends, for example, automated visit reminders, personalized health tips or survey questions to patients, who then can respond and pass their preferences, outcomes, symptoms and survey answers. 
 
-Connect for Life™  was initially launched to reduce the information gap between patient and providers by leveraging mobiles phones. It was based on the MoTech platform to reach people in remote settings with limited health resources available for diseases with a strong stigma like HIV. Connect for Life™  OpenMRS is a next version developed by SolDevelo for Johnson & Johnson Global Public Health that is integrated in OpenMRS. The precursor Connect for Life™ Motech has multiple projects currently ongoing in Philippines, Uganda and India supporting HIV, TB and COVID-19 disease management programs. More information and publications can be found on the website ([Connect for Life™ (connect-for-life.org)](http://www.connect-for-life.org/)).
+Connect for Life™  was initially launched to reduce the information gap between patient and providers by leveraging mobiles phones. It was based on the MoTech platform to reach people in remote settings with limited health resources available for diseases with a strong stigma like HIV. Connect for Life™  OpenMRS is a next version developed by SolDevelo for Johnson & Johnson Global Public Health that is integrated in OpenMRS. The precursor Connect for Life™ Motech has multiple projects currently ongoing in Philippines, Uganda and India supporting HIV, TB and COVID-19 disease management programs. More information and publications can be found on the website ([Connect for Life™ (connect-for-life.org)](http://www.connect-for-life.org)).
 
 New features and additions are continuously being developed and added, as requirements arise from current partnership insights and new implementations.
 
@@ -11,7 +11,7 @@ New features and additions are continuously being developed and added, as requir
 
 | Resource         | Location                                                                                          |
 | ---------------  | ------------------------------------------------------------------------------------------------- |
-| Official website | [www.connect-for-life.org](http://www.connect-for-life.org/)                                      |
+| Official website | [www.connect-for-life.org](http://www.connect-for-life.org)                                      |
 | Downloads        | [Releases](https://github.com/ConnectForLife/cfl-distribution/releases)            |
 | Source code      | [GitHub](https://github.com/ConnectForLife)                                                       |
 | Demo Site        | [Public AWS Demo](http://demo.jnj.connect-for-life.org/openmrs)<br/>Credentials: admin / Admin123 |
