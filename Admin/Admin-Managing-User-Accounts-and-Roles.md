@@ -6,7 +6,7 @@ Page allowing to manage user accounts is available from the "System Administrati
 
 [[/uploads/admin2.1.png]]
 
-### Adding a new account
+### Adding new user account
 
 To add a new user account, you need to click the "Add New Account" button.
 
@@ -16,37 +16,29 @@ On this page, in the "Person Details" section, applicable person details need to
 
 [[/uploads/adminaccount1_1.png]]
 
-#### User Account
-
-To add the account, "username", "Locations", "User Role" and "password" fields are mandatory.
+In the "User Account Details"" section, "Username", "Locations", "User Role" and "Password" are mandatory fields.
 
 [[/uploads/adminaccount1_2.png]]
 
 Username must be between 2 and 50 characters and only letters, digits, '.', '-', and '_' are allowed.
-It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox.
+It is possible to add multiple locations to one user by choosing different ones after each other from the dropbox. This location will determine to which location this user can login and view visits.
 The user role will determine the type of account:
 
-|     |  User Role
+|     |  User Role |
 | --- | --- |
 | Admin | System Developer |
-| Doctor | Privilege Level: Doctor |
 | Analyst | Privilege Level: Analyst |
+| Doctor | Privilege Level: Doctor |
 
-Password needs to be at least 8 characters long, and it should have at least one uppercase, one lowercase, one digit and, optionally, special char. Password should be retyped in the “Confirm Password” field. The user account location also should be chosen.
+Password needs to be at least 8 characters long and it should have at least one uppercase, one lowercase, one digit. Password should be retyped in the “Confirm Password” field.
 
-If the "Force Password Change" checkbox is checked, password change is required after the first login. Below is a list of checkboxes to mark representing capabilities that the user will have.
+If the "Force Password Change" checkbox is checked, password change is required after the first login.
 
 ### Editing user account
 
-Clicking the "pen" icon near an account opens it’s "Edit account" page. On the edit page, provided person details are displayed, with user accounts. To edit user account, you need to click the "pen" icon in the top right corner of the section.
+Clicking the "pen" icon near an account opens it’s "Edit account" page.
 
-#### Adding new User Account
-
-By clicking the “+” icon, another user account can be created. Added user account can be retired by clicking the “Retire” button.
-
-[[/uploads/admin2.6.png]]
-
-Click the “Save” button to finish the edition.
+[[/uploads/admin2.5.png]]
 
 More information about administering user accounts can be found on [the OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Administering+Users).
 
@@ -102,7 +94,7 @@ As mentioned in the “Specific account” section, 3 roles can be applied to a 
 
 Table below is created based on the requirements listed above and shows an overview of the role.
 
-| Permissions | System admin | Analyst | Doctor |
+| Permissions | Admin | Analyst | Doctor |
 | --- | --- | --- | --- |
 | manage users | + |     |     |
 | manage locations | + |     |     |
@@ -112,7 +104,7 @@ Table below is created based on the requirements listed above and shows an overv
 
 Based on the information above, the next table shows the relation between rolesand privileges. The reference application provides a default set of roles/privileges which can be used/extended as well.
 
-| Permissions | System admin | Analyst | Doctor |
+| Permissions | Admin | Analyst | Doctor |
 | --- | --- | --- | --- |
 | Add Allergies | + |     | + |
 | Add Cohorts | + |     | + |
