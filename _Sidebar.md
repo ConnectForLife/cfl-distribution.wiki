@@ -19,8 +19,8 @@
 * [[Prerequisites|Call-Flows-Prerequisites]]
 * [[Architecture|Call-Flows-Architecture]]
 * [[Interface|Call-Flows-Interface]]
-* [[Designer|Call-Flows-Designing-Callflows]]
 * [[Providers|Call-Flows-Providers]]
+* [[Designing Call Flows|Call-Flows-Designing-Callflows]]
 * [[Renderers|Call-Flows-Renderers]]
 * [[Troubleshooting|Call-Flows-Troubleshooting]]
 * [[FAQ|Call-Flows-FAQ]]
@@ -111,4 +111,9 @@
 * [[Concepts for actor questions and responses|Technical-Manuals-Concepts-for-actor-questions-and-responses]]
 * [[How add and configure programs widget|How-add-and-configure-programs-widget]]
 </details>
-  
+
+<details>
+<summary>Data Visualization</summary>
+
+* [[Data Visualization|Data-Visualization]]
+</details>
