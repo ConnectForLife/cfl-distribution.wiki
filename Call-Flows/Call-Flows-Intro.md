@@ -4,14 +4,14 @@ The call flows module is used to configure callflows for your application on the
 
 This manual is organized in the following sections.
 
-* [[Pre-requisites|Call-Flows-Prerequisites]] 
+* [[Prerequisites|Call-Flows-Prerequisites]] 
 	* Understanding of HTTP request response cycle 
 	* Velocity Templates Primer 
 	* Underscore JS Templates Primer 
 * [[Architecture|Call-Flows-Architecture]] 
 	* VoiceXML Interaction Sequence 
 	* CCXML Interaction Sequence 
-* [[Call Flows Interface|Call-Flows-Interface]] 
+* [[Interface|Call-Flows-Interface]] 
 	* Main Interface 
 	* Side Bar 
 	* Using Search 
