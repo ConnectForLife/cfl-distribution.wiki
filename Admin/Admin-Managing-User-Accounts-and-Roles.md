@@ -38,7 +38,7 @@ If the "Force Password Change" checkbox is checked, password change is required 
 
 Clicking the "pen" icon near an account opens it’s "Edit account" page.
 
-[[/uploads/adminaccount1_3.png]]
+[[/uploads/adminaccount1_6.png]]
 
 More information about administering user accounts can be found on [the OpenMRS wiki page](https://wiki.openmrs.org/display/docs/Administering+Users).
 
