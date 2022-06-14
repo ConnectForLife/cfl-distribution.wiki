@@ -115,5 +115,5 @@
 <details>
 <summary>Data Visualization/<summary>
 
-* [[Data Visualization|Data-Visualization]]
+[[Data Visualization|Data-Visualization]]
 </details>
