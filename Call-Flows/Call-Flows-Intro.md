@@ -5,7 +5,7 @@ The call flows module is used to configure callflows for your application on the
 This manual is organized in the following sections.
 
 * [[Prerequisites|Call-Flows-Prerequisites]] 
-	* Understanding of HTTP request response cycle 
+	* Understanding of HTTP request-response cycle 
 	* Velocity Templates Primer 
 	* Underscore JS Templates Primer 
 * [[Architecture|Call-Flows-Architecture]] 
