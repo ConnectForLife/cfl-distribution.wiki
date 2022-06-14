@@ -6,9 +6,7 @@ This adds the ability to design the call flows and to configure the IVR provider
 
 [[/uploads/cf4.1.png]]
 
-## Main Interface
-
-The main interface includes links to: 
+The interface includes links to:
 
 * [[Designer|Call-Flows-Designing-Callflows]] to create and model call flows 
 * [[Providers|Call-Flows-Providers]] to configure IVR provider information and to inject Spring services
