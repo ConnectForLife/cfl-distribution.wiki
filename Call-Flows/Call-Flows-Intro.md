@@ -12,12 +12,7 @@ This manual is organized in the following sections.
 	* VoiceXML Interaction Sequence 
 	* CCXML Interaction Sequence 
 * [[Interface|Call-Flows-Interface]] 
-* [[Providers|Call-Flows-Providers]]
-	* Minimal configuration required 
-	* Outbound call configuration 
-	* Call Queueing
-	* Deleting Providers 
-* [[Designing Call Flows|Call-Flows-Designing-Callflows]] 
+* [[Designer|Call-Flows-Designing-Callflows]] 
 	* Modelling the Call Flow 
 		* The Requirement 
 		* The Solution 
@@ -25,6 +20,11 @@ This manual is organized in the following sections.
 	* A Fun Experiment 
 	* Handling Conditionals 
 	* Call Flows Mastery 
+* [[Providers|Call-Flows-Providers]]
+	* Minimal configuration required 
+	* Outbound call configuration 
+	* Call Queueing
+	* Deleting Providers 
 * [[Renderers|Call-Flows-Renderers]]
 	* Adding a Renderer 
 	* Building the Renderer Template 
