@@ -6,11 +6,11 @@ The following technical skills are required to be able to work with the "Call Fl
 
 ## Understanding of HTTP request-response cycle 
 
-Voice Interactions with a caller and the call flows module work around the web’s HTTP request-response model with a IVR Provider’s server as an intermediary node. The application simply needs to respond to HTTP requests and send back HTTP responses. The translation of these requests and responses from voice and to voice is handled by the technology at the IVR provider’s end. 
+Voice interactions with a caller and the call flows module both work around the web’s HTTP request-response model with an IVR provider’s server as an intermediary node. The application simply needs to respond to HTTP requests and send back HTTP responses. The translation of these requests and responses from voice and to voice is handled by the technology at the IVR provider’s end.
 
-The "Call flows" module leverages this understanding in order to generate a voice based HTTP response in the form of VoiceXML / CCXML / CallXML or any other configured custom format. 
+The "Call Flows" module leverages this understanding in order to generate a voice based HTTP response in the form of VoiceXML / CCXML / CallXML or any other configured custom format.
 
-The "Call flows" module manages the state of what is happening in the call and thus conducts a real live conversation with the caller. For more details, refer the architecture of call flows. 
+The "Call Flows" module manages the state of what is happening in the call and thus conducts a real live conversation with the caller. For more details, refer the architecture of call flows. 
 
 ## Velocity Templates Primer 
 
@@ -20,7 +20,7 @@ Velocity Templates are used in both user and system nodes, while designing Call 
 
 ## Underscore JS Templates Primer 
 
-Underscore JS Templates is a very simple Javascript template engine that is used in the call flow renderers to generate the desired output format 
+Underscore JS Templates is a very simple Javascript template engine that is used in the call flow renderers to generate the desired output format.
 
 It allows just three kinds of delimiters: 
 
@@ -30,7 +30,7 @@ It allows just three kinds of delimiters:
 
 Since arbitrary Javascript code can be included in the template, one can define functions for advanced use. 
 
-To print the following string, Hello, WORLD where WORLD is available inside of a variable aptly named world, the following templates can be used: 
+To print the string "Hello, WORLD", where WORLD is available inside of a variable aptly named world, the following templates can be used: 
 
 	Hello, <%= world %> 
 	<% print('Hello, ' + world); %> 
