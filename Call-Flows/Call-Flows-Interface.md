@@ -2,7 +2,7 @@
 
 This adds the ability to design the call flows and to configure the IVR provider information. It is designed to be user-friendly and intuitive. 
 
-"Call flows" module elements are accessible only by to admin users. To access this module, navigate to the home page of OpenMRS then click on "System Administration":
+"Call Flows" module elements are only accessible to admin users. To access this module, navigate to the home page of OpenMRS then click on "System Administration":
 
 [[/uploads/cf4.1.png]]
 
