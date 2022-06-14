@@ -3,11 +3,7 @@
 Designing a call flow in the system involves the following steps:
 
 * Modeling the call flow
-* Using the built-in test runner
-* Audio Setup 
-* Visualization 
-
-Details are described below.
+* Using the built-in "Test Call Flow"
 
 ## Modeling the call flow
 
@@ -45,7 +41,7 @@ Enter the name of the node, for example, “entry” and click “+ Form”, fol
 
 [[/uploads/cf6.4.png]]
 
-You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the call flow model and generates the content of the user node. Check out renderers for more information.
+You will notice that the vxml renderer section immediately started generating Voice XML based on what we typed. A renderer takes input from the call flow model and generates the content of the user node. Check out [[Renderers|Call-Flows-Renderers]] for more information.
 
 Since we want the caller to enter their preference for addition or multiplication, we need to add a field element. In the entry node, click the “+ Field” button. Enter field as operator and text as in the figure and watch the vxml interface as you type.
 
@@ -61,7 +57,7 @@ You can also leave the grammar fields blank if desired.
 
 The "No Input" field can be used to speak out some text to the caller if the caller has not entered any input within some pre-configured period of time.
 
-The "No Match" field can be used to speak out some text to the caller if the caller has entered input that does not match what we want. For instance, we are expecting digits, and if the user presses a button that is not a digit, the No Match content will be activated.
+The "No Match" field can be used to speak out some text to the caller if the caller has entered input that does not match what we want. For instance, we are expecting digits, and if the user presses a button that is not a digit, the "No Match" content will be activated.
 
 The "Exit" field can be used to terminate the call if the number of times we re-prompted the caller for the correct input exceeded 3.
 
@@ -79,7 +75,7 @@ Click the “Add Interaction” button again to add another pair of nodes. In th
 
 Leave the corresponding server node blank and click the “Save" button.
 
-## Using the built-in test call flow
+## Using the built-in "Test Call Flow"
 
 With the opened call flow, click the “Test Call Flow” tab, below created interactions. The test runner immediately starts executing the currently loaded call flow’s instructions.
 
@@ -113,7 +109,7 @@ Click the “Add Interaction” button a couple of times and create the “reent
 
 [[/uploads/cf6.12.png]]
 
-The renter-operator-handler node simply redirects back to entry-handler, which checks whether the operator is a valid operator all over again. 
+The reenter-operator-handler node simply redirects back to entry-handler, which checks whether the operator is a valid operator all over again. 
 
 [[/uploads/cf6.13.png]]
 
@@ -140,4 +136,4 @@ Click the “Save” to save the call flow.
 
 ## Call flows mastery 
 
-To design more complex call flows, you need to use the available Spring services in your application. These are set in the "Providers" section and once set, they can be accessed in velocity as $myService.
+To design more complex call flows, you need to use the available Spring services in your application. These are set in the [[Providers|Call-Flows-Providers]] section and once set, they can be accessed in velocity as $myService.

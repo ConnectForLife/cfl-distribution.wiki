@@ -111,9 +111,4 @@
 * [[Concepts for actor questions and responses|Technical-Manuals-Concepts-for-actor-questions-and-responses]]
 * [[How add and configure programs widget|How-add-and-configure-programs-widget]]
 </details>
-
-<details>
-<summary>Data Visualization</summary>
-
-* [[Data Visualization|Data-Visualization]]
-</details>
+  
