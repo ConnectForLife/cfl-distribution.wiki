@@ -12,9 +12,6 @@ This manual is organized in the following sections.
 	* VoiceXML Interaction Sequence 
 	* CCXML Interaction Sequence 
 * [[Interface|Call-Flows-Interface]] 
-	* Main Interface 
-	* Side Bar 
-	* Using Search 
 * [[Providers|Call-Flows-Providers]]
 	* Minimal configuration required 
 	* Outbound call configuration 
