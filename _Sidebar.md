@@ -5,7 +5,6 @@
 * [[Managing User Accounts and Roles|Admin-Managing-User-Accounts-and-Roles]]
 * [[Managing Global Properties|Admin-Global-Properties]]
 * [[Managing Relationships|Admin-Relationships]]
-* [[Managing Persons|Admin-Managing-Persons]]
 * [[Managing Apps|Admin-Managing-Apps]]
 * [[Managing Locations|Admin-Managing-Locations]]
 * [[Managing Countries|Admin-Managing-Countries]]
