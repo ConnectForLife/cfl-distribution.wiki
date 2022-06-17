@@ -56,6 +56,7 @@ Links to data visualization and data visualization configuration should be on th
 [[/uploads/Manage_Apps.png]]
 
 3. Find cflui.configureMetadataApps and edit it by clicking pencil icon.
+
 [[/uploads/Configure_Metadata_Apps.png]]
 
 4.Inside "extentions" add two links:
