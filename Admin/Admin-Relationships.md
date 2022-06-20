@@ -1,3 +1,11 @@
+# Relationships in Connect for Life
+
+In the Connect for Life distribution only one relationship is used. The one of "Patient/Caregiver" to have to possibility to have a caregiver assigned to a patient.
+
+[[/uploads/admin4.0.png]]
+
+If you want to add new relationships you can follow the instructions below but do NOT remove the Patient/Caregiver relationship if you want the Connect for Life distribution to work as intended.
+
 # Managing Relationships
 
 To manage a "Relationship Type" you need to go to "Manage Relationship Types" in the "Person" section of the "Advanced Administration" page.
