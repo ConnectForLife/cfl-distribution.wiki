@@ -42,33 +42,11 @@ To Retire a location, you need to click the cross icon "Delete". As a result of 
 
 ## Location tags
 
-### Add location tag
+### Tags in Connect for Life
 
-To add a location tag, you need to click "Manage Location Tags" in the location section on "Configure Metadata" page. 
+Connect for Life has 2 default tags that exist (Login location and Visit location) and are automatically assigned when creating a new location. The Login location gives permissions to login for that location and the Visit location gives permissions to view visits from that location. 
 
-[[/uploads/adminlocation1_1.png]]
-
-Click the "Add New Location Tag” link, fill in Name and Description and click "Save".
-
-Added Location Tag should be visible on the "Edit Location" page of each Location. Marking a checkbox near the location tag adds it to the location. This is currently only available in the legacy admin UI.
-
-Location Tags added to a particular location should be visible also on the "Location Management" page in the legacy admin UI.
-
-[[/uploads/admin7.1.png]]
-
-[[/uploads/admin7.12.png]]
-
-### Retire location tag
-
-To Retire a location Tag, you need to click the cross icon "Retire" of the location tag. Then, in the "Retire Location" section, you can fill in the reason and click the "Confirm” button.
-
-[[/uploads/adminlocation4_1.png]]
-
-### Delete location tag
-
-To Delete a location Tag forever, you need to click the trashcan icon "Delete Forever" of the location tag. Then, In "Delete Forever" section, you can click the "Confirm” button.
-
-**Note:** Location tags in use cannot be deleted!
+**These default tags should never be deleted.**
 
 ## Configure Location Attributes
 
