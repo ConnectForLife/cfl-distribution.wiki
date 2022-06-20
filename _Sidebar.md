@@ -9,6 +9,7 @@
 * [[Managing Locations|Admin-Managing-Locations]]
 * [[Managing Countries|Admin-Managing-Countries]]
 * [[Metadata Sharing|Admin-Metadata-Sharing]]
+* [[Notification Templates|Notification-Template]]
 </details>
 
 <details>
