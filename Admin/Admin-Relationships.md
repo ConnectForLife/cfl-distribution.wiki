@@ -1,6 +1,6 @@
 # Relationships in Connect for Life
 
-In the Connect for Life distribution only one relationship is used. The one of "Patient/Caregiver" to have to possibility to have a caregiver assigned to a patient.
+In the Connect for Life distribution only one relationship is used. The one of "Patient/Caregiver" to have the possibility to have a caregiver assigned to a patient.
 
 [[/uploads/admin4.0.png]]
 
