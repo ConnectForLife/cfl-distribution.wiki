@@ -31,3 +31,22 @@ For SMS you need to input the text using velocity template
 [[/uploads/adhoc-6.png]]
 
 ## Target Patients
+
+Generally, there shall be 3 types of filters (from backed perspective, from user's perspective there shall be no difference)
+1.  Filters on Patient fields, e.g.: gender, date of birth
+    *   Configurable via global parameter
+2.  Filters on any Person Attribute, e.g.: Regimen ('Vaccination program'), LocationAttribute
+    *   Configurable via global parameter
+3.  Special, calculated filters, e.g.: Number of received dosages (related to Regimen, calculated based on occurred visits of visit type configured by special global parameter, the parameter defines vaccination process - how many dosages, what visits, during which visit a vaccination is done)
+
+In case a selection is chosen, the following options should be there (all optional, can be combined):
+
+*   Country
+*   Site location
+*   Regimen
+*   Number of received dosages
+*   Gender
+*   Minimum age
+*   Maximum age
+
+[[/uploads/adhoc-7.png]]
