@@ -50,6 +50,7 @@
 <summary>Messages</summary>
 
 * [[Messages Module|Messages]]
+* [[Ad Hoc Messages|Ad-Hoc-Messages]]
 * [[Responsive Messaging|Messages-Responsive-Messaging]]
 * [[Messages Administration|Messages-Administration]]
 </details>
