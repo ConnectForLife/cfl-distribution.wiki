@@ -50,3 +50,20 @@ In case a selection is chosen, the following options should be there (all option
 *   Maximum age
 
 [[/uploads/adhoc-7.png]]
+
+Once you selected the filters, you can see which patients (if any) are in scope and are bound to receive the message. 
+
+[[/uploads/adhoc-8.png]]
+
+If no parameters are selects, all patients will be in scope.
+
+[[/uploads/adhoc-9.png]]
+
+After reviewing the patient list, you can click 'send' to send the message. You will receive a final confirmation pop-up before the message is send.
+
+[[/uploads/adhoc-10.png]]
+
+After pressing OK, you get the confirmation that the message has been send to the patients
+
+[[/uploads/adhoc-11.png]]
+
